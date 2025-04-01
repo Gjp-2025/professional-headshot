@@ -149,10 +149,10 @@ export async function POST(request: Request) {
       ? deploymentUrl 
       : `https://${deploymentUrl}`;
 
-    const trainWebhook = `https://headshots-starter-clone-10-tan.vercel.app/astria/train-webhook`;
+    const trainWebhook = `${baseUrl}/astria/train-webhook`;
     const trainWebhookWithParams = `${trainWebhook}?user_id=${user.id}&model_id=${modelId}&webhook_secret=${appWebhookSecret}`;
 
-    const promptWebhook = `https://headshots-starter-clone-10-tan.vercel.app/astria/prompt-webhook`;
+    const promptWebhook = `${baseUrl}/astria/prompt-webhook`;
     const promptWebhookWithParams = `${promptWebhook}?user_id=${user.id}&model_id=${modelId}&webhook_secret=${appWebhookSecret}`;
 
     console.log({ trainWebhookWithParams, promptWebhookWithParams });
