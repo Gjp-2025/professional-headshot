@@ -21,6 +21,9 @@ export const viewport = {
 export const metadata = {
   title: "Headshots AI",
   description: "Generate awesome headshots in minutes using AI",
+  alternates: {
+    canonical: 'https://www.professionalheadshot.online'
+  }
 };
 
 export default function RootLayout({
