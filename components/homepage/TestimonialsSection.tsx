@@ -6,19 +6,25 @@ const testimonials = [
     quote: "The AI headshots have significantly enhanced our company's professional image. Our executive team's LinkedIn profiles now project a consistent, high-quality brand presence that aligns with our corporate identity.",
     author: "Emily Thompson",
     role: "Head of Corporate Communications, Fortune 500 Company",
-    avatarUrl: "/homepage/example0001.png"
+    avatarUrl: "/testimonials/executive-woman-1.jpg"
   },
   {
     quote: "As a startup founder, having professional headshots for our team was crucial but expensive. This AI solution delivered studio-quality results at a fraction of the cost, helping us maintain a professional image while managing our budget effectively.",
     author: "David Rodriguez",
     role: "CEO & Founder, Tech Startup",
-    avatarUrl: "/homepage/example0002.png"
+    avatarUrl: "/testimonials/startup-ceo-1.jpg"
   },
   {
     quote: "The turnaround time and quality of these AI-generated headshots exceeded our expectations. We were able to update our entire sales team's professional profiles within hours, maintaining consistency across all our digital platforms.",
     author: "Sarah Chen",
     role: "VP of Sales, Global Enterprise",
-    avatarUrl: "/homepage/example0003.png"
+    avatarUrl: "/testimonials/sales-director-1.jpg"
+  },
+  {
+    quote: "The consistent quality across all our team's AI headshots has greatly improved our marketing materials. Our clients have noticed the professional upgrade, commenting on how polished our team page looks now.",
+    author: "Michael Jenkins",
+    role: "Marketing Director, Mid-size Agency",
+    avatarUrl: "/testimonials/marketing-director-1.jpg"
   }
 ]
 
@@ -35,7 +41,7 @@ export default function TestimonialsSection() {
             Discover how leading companies and professionals are transforming their digital presence with our AI headshot technology.
           </p>
         </div>
-        <div className="headshot-testimonials-grid mt-16 grid gap-8 md:grid-cols-3">
+        <div className="headshot-testimonials-grid mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           {testimonials.map((testimonial, index) => (
             <TestimonialCard
               key={index}
