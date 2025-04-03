@@ -49,34 +49,34 @@ export default function FAQSection() {
 
   const faqs = [
     {
-      question: "How does AI headshot generation work?",
+      question: "How does your AI technology ensure professional-grade headshots?",
       answer:
-        "Our AI technology analyzes your uploaded selfies to understand your facial features, expressions, and style. It then generates professional headshots that maintain your likeness while enhancing quality, lighting, and background. The entire process takes about 20 minutes from upload to delivery.",
+        "Our advanced AI system combines multiple neural networks to analyze facial features, expressions, and lighting conditions. It then applies professional photography principles, including optimal lighting, background enhancement, and facial feature refinement, to create headshots that meet corporate standards. The technology has been trained on thousands of professional business portraits to ensure consistent, high-quality results.",
     },
     {
-      question: "What kind of photos should I upload?",
+      question: "What makes your service different from traditional photography studios?",
       answer:
-        "For best results, upload at least 4 high-quality selfies with good lighting. Photos should be front-facing with only one person in the frame. Avoid wearing glasses or hats, and try to capture different expressions and angles for more variety in your results.",
+        "Unlike traditional studios, our AI-powered service offers instant scalability, consistent quality, and significant cost savings. You can update your entire team's professional images in minutes rather than days, with guaranteed consistency across all headshots. Our technology also eliminates the need for scheduling, travel, and studio setup, making it ideal for remote teams and fast-growing companies.",
     },
     {
-      question: "Can I use these headshots professionally?",
+      question: "How do you ensure privacy and data security for corporate clients?",
       answer:
-        "All our plans include commercial usage rights. You can use your AI-generated headshots for LinkedIn profiles, company websites, social media, resumes, portfolios, and any other professional purpose.",
+        "We implement enterprise-grade security measures, including end-to-end encryption, secure data storage, and strict access controls. All uploaded images are processed in secure environments and automatically deleted after generation. We are GDPR and CCPA compliant, and offer additional security features for enterprise clients, including custom data retention policies and dedicated security teams.",
     },
     {
-      question: "How many different styles can I get?",
+      question: "Can you accommodate specific corporate branding requirements?",
       answer:
-        "The number of styles depends on your plan. Basic and Premium plans include multiple style options such as professional, corporate, creative, casual, and industry-specific looks. You can preview all available styles before making your final selection.",
+        "Yes, we offer custom styling options to match your company's brand guidelines. This includes specific background colors, lighting preferences, and even custom filters to maintain brand consistency across all team headshots. Enterprise clients can work with our design team to create custom presets that align with their corporate identity.",
     },
     {
-      question: "What if I'm not satisfied with the results?",
+      question: "What support do you provide for large-scale team implementations?",
       answer:
-        "We stand behind our AI technology and want you to be completely satisfied. If you're not happy with your headshots, contact our support team within 7 days of delivery, and we'll work with you to improve the results or provide a refund.",
+        "For enterprise clients, we provide dedicated account managers, bulk upload capabilities, and custom integration options. Our team can assist with onboarding, provide training materials, and help implement the service across your organization. We also offer API access for seamless integration with your existing HR and corporate systems.",
     },
     {
-      question: "How quickly will I receive my headshots?",
+      question: "How do you handle international teams with diverse representation?",
       answer:
-        "Standard processing time is approximately 20 minutes. Premium plan users receive priority processing. Once your headshots are ready, you'll receive an email notification with a link to view and download your images.",
+        "Our AI technology has been trained on a diverse dataset to ensure accurate representation across different ethnicities, skin tones, and cultural contexts. We continuously update our models to maintain inclusivity and provide region-specific styling options to respect cultural preferences in professional imagery.",
     },
   ]
 
