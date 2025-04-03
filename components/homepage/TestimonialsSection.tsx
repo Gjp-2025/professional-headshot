@@ -3,36 +3,36 @@ import TestimonialCard from "@/components/homepage/testimonial-card"
 
 const testimonials = [
   {
-    quote: "The quality of these AI headshots is incredible. I've updated all my professional profiles and received so many compliments.",
-    author: "Sarah Johnson",
-    role: "Marketing Director",
+    quote: "The AI headshots have significantly enhanced our company's professional image. Our executive team's LinkedIn profiles now project a consistent, high-quality brand presence that aligns with our corporate identity.",
+    author: "Emily Thompson",
+    role: "Head of Corporate Communications, Fortune 500 Company",
     avatarUrl: "/homepage/example0001.png"
   },
   {
-    quote: "As a freelancer, having professional headshots was a game-changer for my personal brand. The process was so quick and easy!",
-    author: "Michael Chen",
-    role: "UX Designer",
+    quote: "As a startup founder, having professional headshots for our team was crucial but expensive. This AI solution delivered studio-quality results at a fraction of the cost, helping us maintain a professional image while managing our budget effectively.",
+    author: "David Rodriguez",
+    role: "CEO & Founder, Tech Startup",
     avatarUrl: "/homepage/example0002.png"
   },
   {
-    quote: "I was skeptical at first, but the results blew me away. These look better than the professional photos I paid hundreds for.",
-    author: "Mark Williams",
-    role: "Software Engineer",
+    quote: "The turnaround time and quality of these AI-generated headshots exceeded our expectations. We were able to update our entire sales team's professional profiles within hours, maintaining consistency across all our digital platforms.",
+    author: "Sarah Chen",
+    role: "VP of Sales, Global Enterprise",
     avatarUrl: "/homepage/example0003.png"
   }
 ]
 
 export default function TestimonialsSection() {
   return (
-    <section className="py-20 md:py-32">
+    <section className="py-20 md:py-32 bg-gradient-to-b from-background to-muted/30">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center gap-4 text-center md:gap-8">
           <Badge variant="outline" className="mb-2">
-            Testimonials
+            Enterprise Success Stories
           </Badge>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">What Our Users Say</h2>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">Trusted by Business Leaders</h2>
           <p className="max-w-[700px] text-muted-foreground text-lg">
-            Thousands of professionals have transformed their online presence with our AI headshots.
+            Discover how leading companies and professionals are transforming their digital presence with our AI headshot technology.
           </p>
         </div>
         <div className="mt-16 grid gap-8 md:grid-cols-3">
