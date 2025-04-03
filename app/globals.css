@@ -65,6 +65,89 @@
   .pricing-feature {
     @apply flex items-center gap-2 text-sm;
   }
+
+  /* 页面统一间距和排版 */
+  /* 统一页面Section间距 */
+  .headshot-hero,
+  .headshot-features,
+  .headshot-examples,
+  .headshot-process,
+  .headshot-testimonials,
+  .headshot-faq,
+  .headshot-cta {
+    @apply py-20 md:py-28 overflow-hidden;
+  }
+
+  /* 统一页面内容容器 */
+  .headshot-hero-container,
+  .headshot-features-container,
+  .headshot-examples-container,
+  .headshot-process-container,
+  .headshot-testimonials-container,
+  .headshot-faq-container,
+  .headshot-cta-container {
+    @apply px-4 md:px-8 mx-auto;
+  }
+
+  /* 统一页面标题 */
+  .headshot-hero-title,
+  .headshot-features-title,
+  .headshot-examples-title,
+  .headshot-process-heading,
+  .headshot-testimonials-title,
+  .headshot-faq-title,
+  .headshot-cta-title {
+    @apply text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl mb-4 leading-tight;
+  }
+
+  /* 统一页面描述 */
+  .headshot-hero-description,
+  .headshot-features-description,
+  .headshot-examples-description,
+  .headshot-process-subheading,
+  .headshot-testimonials-description,
+  .headshot-faq-description,
+  .headshot-cta-description {
+    @apply text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed;
+  }
+
+  /* 统一卡片样式 */
+  .headshot-feature-card,
+  .headshot-process-step,
+  .headshot-testimonial-card {
+    @apply rounded-xl border bg-background p-6 shadow-sm transition-all duration-200 hover:shadow-md;
+  }
+
+  /* 统一响应式网格布局 */
+  .headshot-features-grid,
+  .headshot-examples-grid,
+  .headshot-process-steps,
+  .headshot-testimonials-grid {
+    @apply mt-12 md:mt-16 gap-6 md:gap-8;
+  }
+
+  /* 移动端优化 */
+  @media (max-width: 640px) {
+    .headshot-hero-title,
+    .headshot-features-title,
+    .headshot-examples-title,
+    .headshot-process-heading,
+    .headshot-testimonials-title,
+    .headshot-faq-title,
+    .headshot-cta-title {
+      @apply text-2xl leading-tight;
+    }
+
+    .headshot-hero-description,
+    .headshot-features-description,
+    .headshot-examples-description,
+    .headshot-process-subheading,
+    .headshot-testimonials-description,
+    .headshot-faq-description,
+    .headshot-cta-description {
+      @apply text-base;
+    }
+  }
 }
 
 .sentence-case:first-letter {
