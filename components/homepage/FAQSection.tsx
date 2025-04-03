@@ -6,7 +6,7 @@ export default function FAQSection() {
     <section id="faq" className="headshot-faq py-20 md:py-32 bg-gradient-to-b from-background to-muted/30">
       <div className="headshot-faq-container container px-4 md:px-6">
         <div className="headshot-faq-header flex flex-col items-center justify-center gap-4 text-center md:gap-8">
-          <Badge className="headshot-faq-badge mb-2" variant="outline">
+          <Badge variant="outline" className="headshot-faq-badge mb-2">
             Professional Support
           </Badge>
           <h2 className="headshot-faq-title text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">

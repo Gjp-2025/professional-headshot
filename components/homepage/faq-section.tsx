@@ -44,11 +44,7 @@ function FAQItem({ question, answer, isOpen, onClick, index }: FAQItemProps) {
   )
 }
 
-interface FAQSectionProps {
-  className?: string;
-}
-
-export default function FAQSection({ className = "" }: FAQSectionProps) {
+export default function FAQSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0)
 
   const faqs = [
@@ -85,7 +81,7 @@ export default function FAQSection({ className = "" }: FAQSectionProps) {
   ]
 
   return (
-    <div className={`w-full max-w-3xl mx-auto ${className}`}>
+    <div className="w-full max-w-3xl mx-auto">
       {faqs.map((faq, index) => (
         <FAQItem
           key={index}
