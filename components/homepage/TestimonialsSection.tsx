@@ -24,23 +24,22 @@ const testimonials = [
 
 export default function TestimonialsSection() {
   return (
-    <section className="headshot-testimonials py-20 md:py-32 bg-gradient-to-b from-background to-muted/30">
-      <div className="headshot-testimonials-container container px-4 md:px-6">
-        <div className="headshot-testimonials-header flex flex-col items-center justify-center gap-4 text-center md:gap-8">
-          <Badge variant="outline" className="headshot-testimonials-badge mb-2">
+    <section className="py-20 md:py-32 bg-gradient-to-b from-background to-muted/30">
+      <div className="container px-4 md:px-6">
+        <div className="flex flex-col items-center justify-center gap-4 text-center md:gap-8">
+          <Badge variant="outline" className="mb-2">
             Enterprise Success Stories
           </Badge>
-          <h2 className="headshot-testimonials-title text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">Trusted by Business Leaders</h2>
-          <p className="headshot-testimonials-description max-w-[700px] text-muted-foreground text-lg">
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">Trusted by Business Leaders</h2>
+          <p className="max-w-[700px] text-muted-foreground text-lg">
             Discover how leading companies and professionals are transforming their digital presence with our AI headshot technology.
           </p>
         </div>
-        <div className="headshot-testimonials-grid mt-16 grid gap-8 md:grid-cols-3">
+        <div className="mt-16 grid gap-8 md:grid-cols-3">
           {testimonials.map((testimonial, index) => (
             <TestimonialCard
               key={index}
               {...testimonial}
-              className="headshot-testimonial-card"
             />
           ))}
         </div>
