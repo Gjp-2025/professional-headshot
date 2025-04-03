@@ -10,6 +10,9 @@ import TestimonialsSection from "@/components/homepage/TestimonialsSection"
 import PricingSection from "@/components/homepage/PricingSection"
 import FAQSection from "@/components/homepage/FAQSection"
 import CTASection from "@/components/homepage/CTASection"
+import UseCasesSection from "@/components/homepage/UseCasesSection"
+import PhotoTipsSection from "@/components/homepage/PhotoTipsSection"
+import SuccessStoriesSection from "@/components/homepage/SuccessStoriesSection"
 
 export const dynamic = "force-dynamic"
 
@@ -31,7 +34,10 @@ export default async function Index() {
         <FeaturesSection />
         <ExamplesSection />
         <ProcessSection />
+        <UseCasesSection />
+        <PhotoTipsSection />
         <PricingSection />
+        <SuccessStoriesSection />
         <TestimonialsSection />
         <BrandsSection />
         <FAQSection />
