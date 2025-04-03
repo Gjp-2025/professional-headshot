@@ -28,12 +28,12 @@ export default async function Index() {
     <div className="flex min-h-screen flex-col">
       <div className="flex-1">
         <HeroSection />
-        <BrandsSection />
-        <ProcessSection />
         <FeaturesSection />
         <ExamplesSection />
-        <TestimonialsSection />
+        <ProcessSection />
         <PricingSection />
+        <TestimonialsSection />
+        <BrandsSection />
         <FAQSection />
         <CTASection />
       </div>
