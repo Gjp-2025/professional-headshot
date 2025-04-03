@@ -19,8 +19,9 @@ export const viewport = {
 };
 
 export const metadata = {
-  title: "Headshots AI",
-  description: "Generate awesome headshots in minutes using AI",
+  title: "Professional Headshot AI | Business & Corporate Portrait Generator",
+  description: "Create professional headshots with our AI generator. Get high-quality, customized professional headshot photos perfect for LinkedIn, resumes, and corporate profiles. Transform your professional image with realistic business portraits in minutes. Professional headshot solutions for executives and job seekers.",
+  keywords: "professional headshot, linkedin headshot, business headshot, corporate headshot, resume photo, executive portrait, professional profile picture, business portrait, career photo, job application headshot",
   alternates: {
     canonical: 'https://www.professionalheadshot.online'
   }

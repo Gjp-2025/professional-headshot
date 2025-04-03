@@ -25,26 +25,26 @@ interface PricingTier {
 export default function ModernPricing() {
   const tiers: PricingTier[] = [
     {
-      title: "Starter",
+      title: "Business Starter",
       price: "1 Credit",
-      description: "Perfect for individuals looking to enhance their online presence.",
-      features: ["4 AI Headshots"],
-      buttonText: "Choose Starter",
+      description: "Perfect for professionals needing a LinkedIn profile upgrade.",
+      features: ["4 Professional Business Headshots"],
+      buttonText: "Choose Business Starter",
     },
     {
-      title: "Basic",
+      title: "Corporate Standard",
       price: "3 Credits",
-      description: "Ideal for professionals requiring frequent updates to their profiles.",
-      features: ["12 AI Headshots"],
-      buttonText: "Choose Basic",
+      description: "Ideal for executives requiring multiple professional headshot options.",
+      features: ["12 Premium Business Portraits"],
+      buttonText: "Choose Corporate Standard",
       popular: true,
     },
     {
-      title: "Premium",
+      title: "Executive Premium",
       price: "5 Credits",
-      description: "The best value with unlimited possibilities.",
-      features: ["20 AI Headshots"],
-      buttonText: "Choose Premium",
+      description: "Complete professional image solution for business leaders.",
+      features: ["20 Executive-Grade Corporate Headshots"],
+      buttonText: "Choose Executive Premium",
       bestValue: true,
     },
   ]

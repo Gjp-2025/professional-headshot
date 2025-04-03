@@ -7,13 +7,13 @@ export default function PricingSection() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center gap-4 text-center md:gap-8">
           <Badge variant="outline" className="mb-2">
-            Pricing
+            Professional Pricing
           </Badge>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
-            Professional-grade headshots for <span className="text-primary">a fraction</span> of the cost
+            Premium Business Headshots at <span className="text-primary">Affordable Rates</span>
           </h2>
           <p className="max-w-[700px] text-muted-foreground text-lg">
-            Professional photographers charge $200-$500 for a session. Our AI creates stunning headshots for much less.
+            Professional corporate photographers charge $300-$600 for business headshot sessions. Our AI delivers studio-quality professional headshots for LinkedIn and corporate use at a fraction of the cost.
           </p>
         </div>
         <div className="mt-16">

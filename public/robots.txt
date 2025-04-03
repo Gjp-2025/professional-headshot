@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /private/
+Disallow: /admin/
+Disallow: /auth/
+Disallow: /api/
 
 Sitemap: https://www.professionalheadshot.online/sitemap.xml 
