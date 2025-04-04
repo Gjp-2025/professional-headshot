@@ -162,12 +162,12 @@ export const Login = ({
         </div>
         
         {/* 邮件提示信息 */}
-        <div className="mt-8 max-w-sm w-full bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 p-4 rounded-xl">
+        <div className="mt-8 max-w-sm w-full bg-[#f0f4f8] dark:bg-[#0c3b5e]/20 border border-[#0a4a7c]/20 dark:border-[#0a4a7c]/50 p-4 rounded-xl">
           <div className="flex items-start gap-3">
-            <Info className="h-5 w-5 text-blue-500 dark:text-blue-400 mt-0.5 flex-shrink-0" />
+            <Info className="h-5 w-5 text-[#0a4a7c] dark:text-[#4a8fc0] mt-0.5 flex-shrink-0" />
             <div className="flex flex-col gap-2">
-              <h3 className="text-sm font-medium text-blue-700 dark:text-blue-300">Email Verification Tips</h3>
-              <ul className="text-xs text-blue-600 dark:text-blue-300 opacity-80 space-y-1.5">
+              <h3 className="text-sm font-medium text-[#0a4a7c] dark:text-[#4a8fc0]">Email Verification Tips</h3>
+              <ul className="text-xs text-[#0a4a7c]/80 dark:text-[#4a8fc0]/90 space-y-1.5">
                 <li className="flex items-center gap-1.5">
                   <Mail className="h-3.5 w-3.5" />
                   Look for an email from "Supabase Auth" in your inbox
