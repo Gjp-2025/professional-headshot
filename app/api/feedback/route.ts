@@ -3,11 +3,11 @@ import { cookies } from "next/headers"
 import { NextResponse } from "next/server"
 import { z } from "zod"
 
-// 验证反馈数据的模式
+// Validation schema for feedback data
 const feedbackSchema = z.object({
   name: z.string().optional(),
   email: z.string().email().optional(),
-  message: z.string().min(1, "消息不能为空"),
+  message: z.string().min(1, "Message cannot be empty"),
 })
 
 export async function POST(req: Request) {
@@ -15,23 +15,23 @@ export async function POST(req: Request) {
     const supabase = createRouteHandlerClient({ cookies })
     const body = await req.json()
 
-    // 验证输入数据
+    // Validate input data
     const result = feedbackSchema.safeParse(body)
     if (!result.success) {
       return NextResponse.json(
-        { error: "验证失败", details: result.error.format() },
+        { error: "Validation failed", details: result.error.format() },
         { status: 400 }
       )
     }
 
     const { name, email, message } = result.data
 
-    // 检查当前用户（如果已登录）
+    // Check current user (if logged in)
     const {
       data: { user },
     } = await supabase.auth.getUser()
 
-    // 插入反馈
+    // Insert feedback
     const { data, error } = await supabase.from("feedback").insert({
       name,
       email,
@@ -40,18 +40,18 @@ export async function POST(req: Request) {
     })
 
     if (error) {
-      console.error("提交反馈时出错:", error)
+      console.error("Error submitting feedback:", error)
       return NextResponse.json(
-        { error: "提交反馈时出错" },
+        { error: "Error submitting feedback" },
         { status: 500 }
       )
     }
 
     return NextResponse.json({ success: true })
   } catch (error) {
-    console.error("处理反馈时出错:", error)
+    console.error("Error processing feedback:", error)
     return NextResponse.json(
-      { error: "处理反馈时出错" },
+      { error: "Error processing feedback" },
       { status: 500 }
     )
   }

@@ -77,12 +77,12 @@ export default function Footer() {
                   href="/feedback" 
                   className="text-sm text-muted-foreground hover:text-foreground transition-colors"
                 >
-                  反馈
+                  Feedback
                 </Link>
               </li>
               <li>
                 <Link 
-                  href="mailto:support@astria.ai" 
+                  href="mailto:gejinpeng2023@Gmail.com" 
                   className="text-sm text-muted-foreground hover:text-foreground transition-colors"
                 >
                   Contact

@@ -62,7 +62,7 @@ export default async function Navbar() {
               </Link>
             )}
             <Link href="/feedback" className="text-sm font-medium hover:text-primary transition-colors">
-              反馈
+              Feedback
             </Link>
           </nav>
         )}
@@ -76,7 +76,7 @@ export default async function Navbar() {
                 Login
               </Link>
               <Link href="/feedback" className="hidden sm:block text-sm font-medium hover:text-primary transition-colors">
-                反馈
+                Feedback
               </Link>
               <Link href="/login">
                 <Button>Create headshots</Button>
@@ -102,7 +102,7 @@ export default async function Navbar() {
                   <DropdownMenuSeparator />
                   <Link href="/feedback">
                     <DropdownMenuItem>
-                      反馈
+                      Feedback
                     </DropdownMenuItem>
                   </Link>
                   <DropdownMenuSeparator />

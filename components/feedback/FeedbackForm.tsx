@@ -19,11 +19,11 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { toast } from "@/components/ui/use-toast"
 
-// 验证反馈数据的模式
+// Validation schema for feedback data
 const feedbackSchema = z.object({
   name: z.string().optional(),
-  email: z.string().email("请输入有效的电子邮件地址").optional().or(z.literal("")),
-  message: z.string().min(1, "消息不能为空"),
+  email: z.string().email("Please enter a valid email address").optional().or(z.literal("")),
+  message: z.string().min(1, "Message cannot be empty"),
 })
 
 type FeedbackFormValues = z.infer<typeof feedbackSchema>
@@ -45,15 +45,15 @@ export default function FeedbackForm() {
     try {
       await axios.post("/api/feedback", data)
       toast({
-        title: "提交成功！",
-        description: "感谢您的反馈，我们会尽快处理。",
+        title: "Submission successful!",
+        description: "Thank you for your feedback, we will process it as soon as possible.",
       })
       form.reset()
     } catch (error) {
-      console.error("提交反馈时出错:", error)
+      console.error("Error submitting feedback:", error)
       toast({
-        title: "提交失败",
-        description: "提交反馈时出错，请稍后再试。",
+        title: "Submission failed",
+        description: "An error occurred while submitting feedback. Please try again later.",
         variant: "destructive",
       })
     } finally {
@@ -64,9 +64,9 @@ export default function FeedbackForm() {
   return (
     <div className="mx-auto max-w-md space-y-6 p-6 rounded-lg border bg-background shadow-sm">
       <div className="space-y-2 text-center">
-        <h2 className="text-2xl font-bold">用户反馈</h2>
+        <h2 className="text-2xl font-bold">Feedback</h2>
         <p className="text-muted-foreground">
-          我们非常重视您的意见，请随时向我们提供您的反馈。
+          We highly value your opinion. Please feel free to provide your feedback.
         </p>
       </div>
       <Form {...form}>
@@ -76,9 +76,9 @@ export default function FeedbackForm() {
             name="name"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>姓名（可选）</FormLabel>
+                <FormLabel>Name (Optional)</FormLabel>
                 <FormControl>
-                  <Input placeholder="您的姓名" {...field} />
+                  <Input placeholder="Your name" {...field} />
                 </FormControl>
                 <FormMessage />
               </FormItem>
@@ -89,9 +89,9 @@ export default function FeedbackForm() {
             name="email"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>电子邮件（可选）</FormLabel>
+                <FormLabel>Email (Optional)</FormLabel>
                 <FormControl>
-                  <Input placeholder="您的电子邮件" {...field} />
+                  <Input placeholder="Your email" {...field} />
                 </FormControl>
                 <FormMessage />
               </FormItem>
@@ -102,10 +102,10 @@ export default function FeedbackForm() {
             name="message"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>消息</FormLabel>
+                <FormLabel>Message</FormLabel>
                 <FormControl>
                   <Textarea
-                    placeholder="请分享您的想法、建议或问题..."
+                    placeholder="Please share your thoughts, suggestions, or questions..."
                     className="min-h-[120px]"
                     {...field}
                   />
@@ -115,7 +115,7 @@ export default function FeedbackForm() {
             )}
           />
           <Button type="submit" className="w-full" disabled={isSubmitting}>
-            {isSubmitting ? "提交中..." : "提交反馈"}
+            {isSubmitting ? "Submitting..." : "Submit Feedback"}
           </Button>
         </form>
       </Form>
