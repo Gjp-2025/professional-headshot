@@ -22,6 +22,15 @@ export const metadata = {
   title: "Professional Headshot AI | Business & Corporate Portrait Generator",
   description: "Create professional headshots with our AI generator. Get high-quality, customized professional headshot photos perfect for LinkedIn, resumes, and corporate profiles. Transform your professional image with realistic business portraits in minutes. Professional headshot solutions for executives and job seekers.",
   keywords: "professional headshot, linkedin headshot, business headshot, corporate headshot, resume photo, executive portrait, professional profile picture, business portrait, career photo, job application headshot",
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+      { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' }
+    ],
+    shortcut: '/favicon.ico',
+    apple: '/favicon.ico'
+  },
   alternates: {
     canonical: 'https://www.professionalheadshot.online'
   }
@@ -34,6 +43,12 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16" />
+        <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32" />
+        <meta httpEquiv="Cache-Control" content="max-age=0, must-revalidate" />
+      </head>
       <body className="min-h-screen flex flex-col bg-background">
         {/* Google tag (gtag.js) */}
         <Script async src="https://www.googletagmanager.com/gtag/js?id=G-YE4EWG8EVV" strategy="afterInteractive" />
