@@ -20,11 +20,18 @@ export default function CTASection() {
           <p className="max-w-[700px] text-gray-300 text-lg">
             Join thousands of professionals who have elevated their online presence with our AI-generated headshots.
           </p>
-          <Link href="/login" className="mt-4">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-white">
-              Create your headshots now
-            </Button>
-          </Link>
+          <div className="mt-4 flex flex-col sm:flex-row gap-4">
+            <Link href="/login">
+              <Button size="lg" className="bg-primary hover:bg-primary/90 text-white">
+                Create your headshots now
+              </Button>
+            </Link>
+            <Link href="/feedback">
+              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
+                提供反馈
+              </Button>
+            </Link>
+          </div>
         </div>
 
         <div className="mt-16 grid gap-4 grid-cols-2 sm:grid-cols-4">

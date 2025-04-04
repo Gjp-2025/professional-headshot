@@ -74,6 +74,14 @@ export default function Footer() {
             <ul className="space-y-2">
               <li>
                 <Link 
+                  href="/feedback" 
+                  className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+                >
+                  反馈
+                </Link>
+              </li>
+              <li>
+                <Link 
                   href="mailto:support@astria.ai" 
                   className="text-sm text-muted-foreground hover:text-foreground transition-colors"
                 >

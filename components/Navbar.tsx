@@ -61,6 +61,9 @@ export default async function Navbar() {
                 Get Credits
               </Link>
             )}
+            <Link href="/feedback" className="text-sm font-medium hover:text-primary transition-colors">
+              反馈
+            </Link>
           </nav>
         )}
 
@@ -71,6 +74,9 @@ export default async function Navbar() {
             <>
               <Link href="/login" className="hidden sm:block text-sm font-medium hover:text-primary transition-colors">
                 Login
+              </Link>
+              <Link href="/feedback" className="hidden sm:block text-sm font-medium hover:text-primary transition-colors">
+                反馈
               </Link>
               <Link href="/login">
                 <Button>Create headshots</Button>
@@ -93,6 +99,12 @@ export default async function Navbar() {
                   <DropdownMenuLabel className="text-primary text-center overflow-hidden text-ellipsis">
                     {user.email}
                   </DropdownMenuLabel>
+                  <DropdownMenuSeparator />
+                  <Link href="/feedback">
+                    <DropdownMenuItem>
+                      反馈
+                    </DropdownMenuItem>
+                  </Link>
                   <DropdownMenuSeparator />
                   <form action="/auth/sign-out" method="post">
                     <Button
