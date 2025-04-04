@@ -16,24 +16,24 @@
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
     
-    /* 品牌主色调 */
-    --primary: 221.2 83.2% 53.3%;
-    --primary-foreground: 210 40% 98%;
+    /* 品牌主色调 - 修改为logo的深蓝色 */
+    --primary: 210 100% 25%; /* 深蓝色调 */
+    --primary-foreground: 0 0% 100%;
     
     /* 辅助色 */
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 210 50% 90%;
+    --secondary-foreground: 210 100% 25%;
     --muted: 210 40% 96.1%;
     --muted-foreground: 215.4 16.3% 46.9%;
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 210 50% 85%;
+    --accent-foreground: 210 100% 25%;
     
     /* 功能性颜色 */
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
     --border: 214.3 31.8% 91.4%;
     --input: 214.3 31.8% 91.4%;
-    --ring: 221.2 83.2% 53.3%;
+    --ring: 210 100% 25%; /* 匹配主色调 */
     
     /* 布局变量 */
     --radius: 0.5rem;
@@ -55,16 +55,16 @@
     --popover: 222.2 84% 4.9%;
     --popover-foreground: 210 40% 98%;
     
-    /* 暗色主题品牌色 */
-    --primary: 217.2 91.2% 59.8%;
-    --primary-foreground: 222.2 47.4% 11.2%;
+    /* 暗色主题品牌色 - 修改为更亮的深蓝色 */
+    --primary: 210 100% 35%;
+    --primary-foreground: 0 0% 100%;
     
     /* 暗色主题辅助色 */
-    --secondary: 217.2 32.6% 17.5%;
+    --secondary: 210 50% 20%;
     --secondary-foreground: 210 40% 98%;
     --muted: 217.2 32.6% 17.5%;
     --muted-foreground: 215 20.2% 65.1%;
-    --accent: 217.2 32.6% 17.5%;
+    --accent: 210 50% 25%;
     --accent-foreground: 210 40% 98%;
     
     /* 暗色主题功能性颜色 */
@@ -72,7 +72,7 @@
     --destructive-foreground: 210 40% 98%;
     --border: 217.2 32.6% 17.5%;
     --input: 217.2 32.6% 17.5%;
-    --ring: 224.3 76.3% 48%;
+    --ring: 210 100% 35%; /* 匹配暗色主题主色调 */
   }
   
   /* 全局元素基础样式 */

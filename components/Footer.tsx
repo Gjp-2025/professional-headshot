@@ -8,8 +8,10 @@ export default function Footer() {
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2 font-bold text-xl">
-              <Camera className="h-5 w-5 text-primary" />
-              <span>Headshots AI</span>
+              <span className="flex items-center">
+                <Camera className="h-6 w-6 text-primary" />
+                <span className="text-primary font-bold ml-1">PHAI</span>
+              </span>
             </Link>
             <p className="text-sm text-muted-foreground">
               Professional AI-generated headshots for your online presence.
@@ -92,7 +94,7 @@ export default function Footer() {
         </div>
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t pt-8 md:flex-row">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Headshots AI. All rights reserved.
+            © {new Date().getFullYear()} PHAI. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             <p className="text-sm text-muted-foreground">
