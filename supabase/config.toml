@@ -89,11 +89,6 @@ double_confirm_changes = true
 # If enabled, users need to confirm their email address before signing in.
 enable_confirmations = false
 
-# 自定义邮件模板
-[auth.email.template.magic_link]
-subject = "您的登录魔法链接"
-content_path = "./supabase/templates/magic_link.html"
-
 # Uncomment to customize email template
 # [auth.email.template.invite]
 # subject = "You have been invited"
