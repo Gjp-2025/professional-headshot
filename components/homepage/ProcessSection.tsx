@@ -37,16 +37,16 @@ function ProcessStep({ step, isActive, index }: { step: typeof processSteps[0], 
   const renderVisual = () => {
     if (index === 0) {
       return (
-        <div className="grid grid-cols-3 gap-2 p-4">
+        <div className="workflow-image-grid grid grid-cols-3 gap-2 p-4">
           {step.images?.map((img, i) => (
             <motion.div
               key={`upload-${i}`}
-              className="aspect-square rounded-lg overflow-hidden bg-muted"
+              className="upload-image-container aspect-square rounded-lg overflow-hidden bg-muted"
               initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0.5, y: 10 }}
               transition={{ duration: 0.4, delay: i * 0.1 }}
             >
-              <img src={img} alt="Upload example" className="w-full h-full object-cover" />
+              <img src={img} alt="Upload example" className="upload-image w-full h-full object-cover" />
             </motion.div>
           ))}
         </div>
@@ -56,18 +56,18 @@ function ProcessStep({ step, isActive, index }: { step: typeof processSteps[0], 
     if (index === 1) {
       return (
         <motion.div
-          className="relative"
+          className="processing-image-container relative"
           initial={{ opacity: 0 }}
           animate={isInView ? { opacity: 1 } : { opacity: 0.5 }}
         >
-          <img src={step.processingImage} alt="AI processing" className="rounded-lg w-full" />
+          <img src={step.processingImage} alt="AI processing" className="processing-image rounded-lg w-full" />
           {isInView && (
             <motion.div 
-              className="absolute inset-0 bg-primary/20 flex items-center justify-center rounded-lg"
+              className="processing-overlay absolute inset-0 bg-primary/20 flex items-center justify-center rounded-lg"
               animate={{ opacity: [0, 1, 0] }}
               transition={{ duration: 2, repeat: Infinity }}
             >
-              <div className="w-12 h-12 border-4 border-primary border-t-transparent rounded-full animate-spin" />
+              <div className="processing-spinner w-12 h-12 border-4 border-primary border-t-transparent rounded-full animate-spin" />
             </motion.div>
           )}
         </motion.div>
@@ -75,16 +75,16 @@ function ProcessStep({ step, isActive, index }: { step: typeof processSteps[0], 
     }
 
     return (
-      <div className="grid grid-cols-3 gap-2 p-4">
+      <div className="results-grid grid grid-cols-3 gap-2 p-4">
         {step.resultImages?.map((img, i) => (
           <motion.div
             key={`result-${i}`}
-            className="aspect-square rounded-lg overflow-hidden bg-muted"
+            className="result-image-container aspect-square rounded-lg overflow-hidden bg-muted"
             initial={{ opacity: 0, scale: 0.9 }}
             animate={isInView ? { opacity: 1, scale: 1 } : { opacity: 0.5, scale: 0.95 }}
             transition={{ duration: 0.4, delay: i * 0.1 }}
           >
-            <img src={img} alt="Result example" className="w-full h-full object-cover" />
+            <img src={img} alt="Result example" className="result-image w-full h-full object-cover" />
           </motion.div>
         ))}
       </div>
@@ -98,27 +98,27 @@ function ProcessStep({ step, isActive, index }: { step: typeof processSteps[0], 
       animate={{ opacity: isInView ? 1 : 0, y: isInView ? 0 : 20 }}
       transition={{ duration: 0.5, delay: index * 0.2 }}
       className={cn(
-        "group flex flex-col items-center text-center",
+        "workflow-step group flex flex-col items-center text-center",
         "rounded-2xl border bg-card p-6 shadow-sm transition-all duration-200 hover:shadow-md",
-        isActive && "border-primary"
+        isActive && "border-primary active-step"
       )}
     >
-      <div className="mb-6 flex items-center gap-4">
-        <div className="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary ring-2 ring-primary/20">
-          <div className="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-primary-foreground">
+      <div className="step-header mb-6 flex items-center gap-4">
+        <div className="step-number-container flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary ring-2 ring-primary/20">
+          <div className="step-number flex h-8 w-8 items-center justify-center rounded-full bg-primary text-primary-foreground">
             {step.number}
           </div>
         </div>
-        <div className="flex h-12 w-12 items-center justify-center rounded-full bg-muted transition-transform duration-200 group-hover:scale-110">
+        <div className="step-icon-container flex h-12 w-12 items-center justify-center rounded-full bg-muted transition-transform duration-200 group-hover:scale-110">
           {step.icon}
         </div>
       </div>
 
       {renderVisual()}
 
-      <div className="mt-6 space-y-2">
-        <h3 className="text-xl font-semibold tracking-tight">{step.title}</h3>
-        <p className="text-sm text-muted-foreground">{step.description}</p>
+      <div className="step-content mt-6 space-y-2">
+        <h3 className="step-title text-xl font-semibold tracking-tight">{step.title}</h3>
+        <p className="step-description text-sm text-muted-foreground">{step.description}</p>
       </div>
     </motion.div>
   )
@@ -128,18 +128,18 @@ export default function ProcessSection() {
   const [activeStep, setActiveStep] = useState(0)
 
   return (
-    <section id="how-it-works" className="py-20 md:py-32 bg-gradient-to-b from-background to-muted/30">
-      <div className="container px-4 md:px-6">
-        <div className="flex flex-col items-center justify-center gap-4 text-center md:gap-8">
-          <Badge variant="outline" className="mb-2">
+    <section id="how-it-works" className="workflow-section py-20 md:py-32 bg-gradient-to-b from-background to-muted/30">
+      <div className="corp-container px-4 md:px-6">
+        <div className="workflow-header flex flex-col items-center justify-center gap-4 text-center md:gap-8">
+          <Badge variant="outline" className="workflow-badge mb-2">
             Simple Process
           </Badge>
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">Professional Headshot Creation Process</h2>
-          <p className="max-w-[700px] text-muted-foreground text-lg">
+          <h2 className="workflow-title text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">Professional Headshot Creation Process</h2>
+          <p className="workflow-description max-w-[700px] text-muted-foreground text-lg">
             Our AI technology transforms your photos into professional headshots in three simple steps, delivering multiple styles perfect for your business needs.
           </p>
         </div>
-        <div className="mt-16 grid gap-8 md:grid-cols-3 md:gap-12">
+        <div className="workflow-steps-container mt-16 grid gap-8 md:grid-cols-3 md:gap-12">
           {processSteps.map((step, index) => (
             <ProcessStep
               key={step.number}

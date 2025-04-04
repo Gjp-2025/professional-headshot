@@ -50,20 +50,48 @@
 }
 
 @layer components {
-  .pricing-card {
+  /* Business Plan Card Styles */
+  .business-plan-card {
     @apply relative rounded-lg border bg-background p-6 transition-all hover:shadow-md;
   }
 
-  .pricing-card-popular {
+  .popular-plan {
     @apply border-primary shadow-lg;
   }
 
-  .pricing-badge {
+  .plan-popularity-label {
     @apply absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-primary px-3 py-1 text-xs font-medium text-primary-foreground;
   }
 
-  .pricing-feature {
+  .plan-feature-item {
     @apply flex items-center gap-2 text-sm;
+  }
+  
+  /* Corp Container */
+  .corp-container {
+    @apply container mx-auto;
+  }
+  
+  /* Feature Components */
+  .corp-feature-item {
+    @apply bg-background/80 backdrop-blur-sm border hover:border-primary/20;
+  }
+  
+  .feature-icon-wrapper {
+    @apply rounded-lg bg-primary/10;
+  }
+  
+  /* Workflow Components */
+  .workflow-step {
+    @apply rounded-2xl border bg-card;
+  }
+  
+  .active-step {
+    @apply border-primary;
+  }
+  
+  .workflow-badge {
+    @apply inline-flex items-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2;
   }
 }
 
