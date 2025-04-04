@@ -10,6 +10,7 @@ import { useState } from "react";
 import { SubmitHandler, useForm } from "react-hook-form";
 import { AiOutlineGoogle } from "react-icons/ai";
 import { WaitingForMagicLink } from "./WaitingForMagicLink";
+import { Mail, Clock, Info } from "lucide-react";
 
 type Inputs = {
   email: string;
@@ -100,7 +101,7 @@ export const Login = ({
 
   return (
     <>
-      <div className="flex items-center justify-center p-8">
+      <div className="flex flex-col items-center justify-center p-8">
         <div className="flex flex-col gap-4 bg-neutral-50 dark:bg-neutral-900 border border-neutral-200 p-4 rounded-xl max-w-sm w-full">
           <h1 className="text-xl">Welcome</h1>
           <p className="text-xs opacity-60">
@@ -158,6 +159,29 @@ export const Login = ({
               Continue with Email
             </Button>
           </form>
+        </div>
+        
+        {/* 邮件提示信息 */}
+        <div className="mt-8 max-w-sm w-full bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 p-4 rounded-xl">
+          <div className="flex items-start gap-3">
+            <Info className="h-5 w-5 text-blue-500 dark:text-blue-400 mt-0.5 flex-shrink-0" />
+            <div className="flex flex-col gap-2">
+              <h3 className="text-sm font-medium text-blue-700 dark:text-blue-300">Email Verification Tips</h3>
+              <ul className="text-xs text-blue-600 dark:text-blue-300 opacity-80 space-y-1.5">
+                <li className="flex items-center gap-1.5">
+                  <Mail className="h-3.5 w-3.5" />
+                  Look for an email from "Supabase Auth" in your inbox
+                </li>
+                <li className="flex items-center gap-1.5">
+                  <Clock className="h-3.5 w-3.5" />
+                  During peak times, emails may be delayed by a few minutes
+                </li>
+                <li>
+                  Don't forget to check your spam/junk folder if you don't see it
+                </li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </>
