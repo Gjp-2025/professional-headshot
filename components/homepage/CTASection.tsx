@@ -27,7 +27,7 @@ export default function CTASection() {
               </Button>
             </Link>
             <Link href="/feedback">
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
+              <Button size="lg" className="bg-white text-primary hover:bg-white/90">
                 Provide Feedback
               </Button>
             </Link>
