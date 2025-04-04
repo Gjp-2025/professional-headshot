@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Allow: /api/sitemap
 Disallow: /private/
 Disallow: /admin/
 Disallow: /auth/
