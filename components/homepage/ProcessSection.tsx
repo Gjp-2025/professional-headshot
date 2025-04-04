@@ -109,7 +109,7 @@ function ProcessStep({ step, isActive, index }: { step: typeof processSteps[0], 
             {step.number}
           </div>
         </div>
-        <div className="step-icon-container flex h-12 w-12 items-center justify-center rounded-full bg-muted transition-transform duration-200 group-hover:scale-110">
+        <div className="step-icon-container flex h-12 w-12 items-center justify-center rounded-full bg-muted transition-transform duration-200">
           {step.icon}
         </div>
       </div>

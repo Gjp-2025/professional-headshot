@@ -171,9 +171,28 @@
   }
   
   .workflow-step {
-    @apply group flex flex-col items-center text-center rounded-2xl border bg-card p-6 shadow-sm transition-all duration-300 hover:shadow-md;
+    /* 直接添加类名，而不是使用@apply */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-radius: 1rem;
+    border-width: 1px;
+    background-color: hsl(var(--card));
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    transition-property: all;
+    transition-duration: 300ms;
   }
   
+  /* 添加hover效果 */
+  .workflow-step:hover {
+    box-shadow: var(--shadow-md);
+  }
+  
+  /* 注意: 如果需要使用group功能，请直接在HTML元素上添加group类
+     例如: <div class="workflow-step group">...</div> */
+
   .active-step {
     @apply border-primary;
   }

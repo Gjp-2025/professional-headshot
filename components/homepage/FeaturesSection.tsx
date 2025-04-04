@@ -53,7 +53,7 @@ export default function FeaturesSection() {
               key={index} 
               className="corp-feature-item p-8 rounded-xl bg-background/80 backdrop-blur-sm border border-muted-foreground/10 hover:border-primary/20 transition-all duration-300 hover:shadow-lg"
             >
-              <div className="feature-icon-wrapper h-14 w-14 rounded-lg bg-primary/10 flex items-center justify-center mb-6 transform transition-transform group-hover:scale-110">
+              <div className="feature-icon-wrapper h-14 w-14 rounded-lg bg-primary/10 flex items-center justify-center mb-6 transform transition-transform hover:scale-110">
                 {feature.icon}
               </div>
               <h3 className="feature-title text-xl font-semibold mb-3">{feature.title}</h3>
