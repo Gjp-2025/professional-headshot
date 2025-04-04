@@ -64,20 +64,50 @@ export default function PacksGalleryZone() {
     );
   }
 
+  // 分离corporate headshots和partner's headshots与其他packs
+  const featuredPacks = packs.filter(pack => 
+    pack.title.toLowerCase().includes('corporate headshot') || 
+    pack.title.toLowerCase().includes('partner') && pack.title.toLowerCase().includes('headshot')
+  );
+  
+  const otherPacks = packs.filter(pack => 
+    !(pack.title.toLowerCase().includes('corporate headshot') || 
+    (pack.title.toLowerCase().includes('partner') && pack.title.toLowerCase().includes('headshot')))
+  );
+
   return (
-    <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
-      {packs.map((pack) => (
-        <Link href={`/overview/models/train/${pack.slug}`} key={pack.id} className="w-full h-70 bg-black rounded-md overflow-hidden transition-transform duration-300 hover:scale-105">
-          <img
-            src={pack.cover_url ?? "https://www.astria.ai/assets/logo-b4e21f646fb5879eb91113a70eae015a7413de8920960799acb72c60ad4eaa99.png"}
-            alt={pack.title}
-            className="w-full h-4/5 object-cover"
-          />
-          <div className="text-white w-full p-3 text-md font-bold text-center capitalize leading-tight">
-            {pack.title}
-          </div>
-        </Link>
-      ))}
+    <div className="flex flex-col gap-8">
+      {/* 特色pack行 */}
+      <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+        {featuredPacks.map((pack) => (
+          <Link href={`/overview/models/train/${pack.slug}`} key={pack.id} className="w-full h-70 bg-black rounded-md overflow-hidden transition-transform duration-300 hover:scale-105">
+            <img
+              src={pack.cover_url ?? "https://www.astria.ai/assets/logo-b4e21f646fb5879eb91113a70eae015a7413de8920960799acb72c60ad4eaa99.png"}
+              alt={pack.title}
+              className="w-full h-4/5 object-cover"
+            />
+            <div className="text-white w-full p-3 text-md font-bold text-center capitalize leading-tight">
+              {pack.title}
+            </div>
+          </Link>
+        ))}
+      </div>
+
+      {/* 其他packs */}
+      <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+        {otherPacks.map((pack) => (
+          <Link href={`/overview/models/train/${pack.slug}`} key={pack.id} className="w-full h-70 bg-black rounded-md overflow-hidden transition-transform duration-300 hover:scale-105">
+            <img
+              src={pack.cover_url ?? "https://www.astria.ai/assets/logo-b4e21f646fb5879eb91113a70eae015a7413de8920960799acb72c60ad4eaa99.png"}
+              alt={pack.title}
+              className="w-full h-4/5 object-cover"
+            />
+            <div className="text-white w-full p-3 text-md font-bold text-center capitalize leading-tight">
+              {pack.title}
+            </div>
+          </Link>
+        ))}
+      </div>
     </div>
   );
 }
