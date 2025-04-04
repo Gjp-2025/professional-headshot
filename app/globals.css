@@ -2,99 +2,392 @@
 @tailwind components;
 @tailwind utilities;
 
+/**
+ * 网站颜色和基础变量
+ * 通过CSS变量定义全局样式，便于统一管理
+ */
 @layer base {
   :root {
+    /* 主题基础色彩 */
     --background: 0 0% 100%;
     --foreground: 222.2 84% 4.9%;
     --card: 0 0% 100%;
     --card-foreground: 222.2 84% 4.9%;
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
+    
+    /* 品牌主色调 */
     --primary: 221.2 83.2% 53.3%;
     --primary-foreground: 210 40% 98%;
+    
+    /* 辅助色 */
     --secondary: 210 40% 96.1%;
     --secondary-foreground: 222.2 47.4% 11.2%;
     --muted: 210 40% 96.1%;
     --muted-foreground: 215.4 16.3% 46.9%;
     --accent: 210 40% 96.1%;
     --accent-foreground: 222.2 47.4% 11.2%;
+    
+    /* 功能性颜色 */
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
     --border: 214.3 31.8% 91.4%;
     --input: 214.3 31.8% 91.4%;
     --ring: 221.2 83.2% 53.3%;
+    
+    /* 布局变量 */
     --radius: 0.5rem;
+    --header-height: 4rem;
+    --container-padding: 1rem;
+    --section-spacing: 6rem;
+    
+    /* 过渡效果 */
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
   }
 
   .dark {
+    /* 暗色主题基础色彩 */
     --background: 222.2 84% 4.9%;
     --foreground: 210 40% 98%;
     --card: 222.2 84% 4.9%;
     --card-foreground: 210 40% 98%;
     --popover: 222.2 84% 4.9%;
     --popover-foreground: 210 40% 98%;
+    
+    /* 暗色主题品牌色 */
     --primary: 217.2 91.2% 59.8%;
     --primary-foreground: 222.2 47.4% 11.2%;
+    
+    /* 暗色主题辅助色 */
     --secondary: 217.2 32.6% 17.5%;
     --secondary-foreground: 210 40% 98%;
     --muted: 217.2 32.6% 17.5%;
     --muted-foreground: 215 20.2% 65.1%;
     --accent: 217.2 32.6% 17.5%;
     --accent-foreground: 210 40% 98%;
+    
+    /* 暗色主题功能性颜色 */
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 210 40% 98%;
     --border: 217.2 32.6% 17.5%;
     --input: 217.2 32.6% 17.5%;
     --ring: 224.3 76.3% 48%;
   }
+  
+  /* 全局元素基础样式 */
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    overflow-x: hidden;
+  }
 }
 
+/**
+ * 组件样式定义
+ * 按照功能模块分组，方便维护和管理
+ */
 @layer components {
-  /* Business Plan Card Styles */
-  .business-plan-card {
-    @apply relative rounded-lg border bg-background p-6 transition-all hover:shadow-md;
-  }
-
-  .popular-plan {
-    @apply border-primary shadow-lg;
-  }
-
-  .plan-popularity-label {
-    @apply absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-primary px-3 py-1 text-xs font-medium text-primary-foreground;
-  }
-
-  .plan-feature-item {
-    @apply flex items-center gap-2 text-sm;
-  }
-  
-  /* Corp Container */
+  /* ========== 布局容器 ========== */
   .corp-container {
-    @apply container mx-auto;
+    @apply container mx-auto px-4 md:px-6;
+    max-width: 1280px; /* 设置最大宽度确保在超宽屏幕上不会过宽 */
   }
   
-  /* Feature Components */
+  .section-padding {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+  
+  /* ========== 特性部分样式 ========== */
+  .feature-heading-block {
+    @apply mb-12 md:mb-16;
+  }
+  
+  .feature-badge {
+    @apply inline-flex items-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 mb-4;
+  }
+  
+  .business-section-title {
+    @apply text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl mb-4;
+    letter-spacing: -0.02em;
+  }
+  
+  .feature-description {
+    @apply text-lg md:text-xl text-muted-foreground max-w-[800px] mx-auto;
+  }
+  
+  .business-feature-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 lg:gap-10;
+  }
+  
   .corp-feature-item {
-    @apply bg-background/80 backdrop-blur-sm border hover:border-primary/20;
+    @apply p-8 rounded-xl bg-background/80 backdrop-blur-sm border border-muted-foreground/10 hover:border-primary/20 transition-all duration-300 hover:shadow-lg;
+  }
+  
+  .corp-feature-item:hover .feature-icon-wrapper {
+    @apply transform scale-110 bg-primary/20;
+    transition: transform 0.3s ease, background-color 0.3s ease;
   }
   
   .feature-icon-wrapper {
-    @apply rounded-lg bg-primary/10;
+    @apply h-14 w-14 rounded-lg bg-primary/10 flex items-center justify-center mb-6;
+    transition: transform 0.3s ease, background-color 0.3s ease;
   }
   
-  /* Workflow Components */
+  .feature-title {
+    @apply text-xl font-semibold mb-3;
+  }
+  
+  .feature-text {
+    @apply text-muted-foreground leading-relaxed;
+  }
+  
+  /* ========== 工作流程部分样式 ========== */
+  .workflow-section {
+    @apply py-20 md:py-32 bg-gradient-to-b from-background to-muted/30;
+  }
+  
+  .workflow-header {
+    @apply flex flex-col items-center justify-center gap-4 text-center md:gap-8 mb-12;
+  }
+  
+  .workflow-badge {
+    @apply inline-flex items-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 mb-2;
+  }
+  
+  .workflow-title {
+    @apply text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl;
+    letter-spacing: -0.02em;
+  }
+  
+  .workflow-description {
+    @apply max-w-[700px] text-muted-foreground text-lg;
+  }
+  
+  .workflow-steps-container {
+    @apply mt-12 md:mt-16 grid gap-6 md:grid-cols-3 md:gap-8 lg:gap-10;
+  }
+  
   .workflow-step {
-    @apply rounded-2xl border bg-card;
+    @apply group flex flex-col items-center text-center rounded-2xl border bg-card p-6 shadow-sm transition-all duration-300 hover:shadow-md;
   }
   
   .active-step {
     @apply border-primary;
   }
   
-  .workflow-badge {
-    @apply inline-flex items-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2;
+  .step-header {
+    @apply mb-6 flex items-center gap-4;
+  }
+  
+  .step-number-container {
+    @apply flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary ring-2 ring-primary/20;
+  }
+  
+  .step-number {
+    @apply flex h-8 w-8 items-center justify-center rounded-full bg-primary text-primary-foreground;
+  }
+  
+  .step-icon-container {
+    @apply flex h-12 w-12 items-center justify-center rounded-full bg-muted transition-transform duration-200;
+  }
+  
+  .workflow-step:hover .step-icon-container {
+    @apply scale-110;
+  }
+  
+  .step-content {
+    @apply mt-6 space-y-2;
+  }
+  
+  .step-title {
+    @apply text-xl font-semibold tracking-tight;
+  }
+  
+  .step-description {
+    @apply text-sm text-muted-foreground;
+  }
+  
+  /* 工作流程图片容器 */
+  .workflow-image-grid {
+    @apply grid grid-cols-3 gap-2 p-4 w-full;
+  }
+  
+  .upload-image-container, .result-image-container {
+    @apply aspect-square rounded-lg overflow-hidden bg-muted;
+  }
+  
+  .upload-image, .result-image, .processing-image {
+    @apply w-full h-full object-cover;
+  }
+  
+  .processing-image-container {
+    @apply relative;
+  }
+  
+  .processing-overlay {
+    @apply absolute inset-0 bg-primary/20 flex items-center justify-center rounded-lg;
+  }
+  
+  .processing-spinner {
+    @apply w-12 h-12 border-4 border-primary border-t-transparent rounded-full animate-spin;
+  }
+  
+  /* ========== 价格部分样式 ========== */
+  .pricing-section {
+    @apply border-t py-20 md:py-32 bg-muted/30;
+  }
+  
+  .pricing-header {
+    @apply flex flex-col items-center justify-center gap-4 text-center md:gap-8 mb-12;
+  }
+  
+  .pricing-badge {
+    @apply inline-flex items-center rounded-md border px-2.5 py-0.5 text-xs font-semibold mb-2;
+  }
+  
+  .pricing-title {
+    @apply text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl;
+    letter-spacing: -0.02em;
+  }
+  
+  .pricing-highlight {
+    @apply text-primary;
+  }
+  
+  .pricing-description {
+    @apply max-w-[700px] text-muted-foreground text-lg;
+  }
+  
+  .pricing-content {
+    @apply mt-12 md:mt-16;
+  }
+  
+  .business-pricing-wrapper {
+    @apply mx-auto max-w-4xl px-4;
+  }
+  
+  .pricing-container {
+    @apply flex flex-col items-center justify-center space-y-8;
+  }
+  
+  .pricing-cards-grid {
+    @apply mt-8 grid gap-6 md:grid-cols-3 lg:gap-8;
+  }
+  
+  /* 价格卡片样式 */
+  .business-plan-card {
+    @apply relative rounded-lg border bg-background p-6 transition-all duration-300 hover:shadow-md;
+  }
+  
+  .popular-plan {
+    @apply border-primary shadow-lg;
+  }
+  
+  .plan-popularity-label {
+    @apply absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-primary px-3 py-1 text-xs font-medium text-primary-foreground;
+  }
+  
+  .value-label {
+    @apply absolute -top-3 right-6 rounded-full bg-blue-600 px-3 py-1 text-xs font-medium text-white dark:bg-blue-500;
+  }
+  
+  .value-label-content {
+    @apply flex items-center gap-1;
+  }
+  
+  .plan-title {
+    @apply text-xl font-bold;
+  }
+  
+  .plan-price {
+    @apply mt-4 flex items-baseline;
+  }
+  
+  .price-amount {
+    @apply text-5xl font-extrabold;
+  }
+  
+  .plan-description {
+    @apply mt-4 text-sm text-muted-foreground;
+  }
+  
+  .plan-features {
+    @apply my-6 space-y-4;
+  }
+  
+  .plan-feature-item {
+    @apply flex items-center gap-2 text-sm;
+  }
+  
+  .feature-check {
+    @apply h-5 w-5 text-primary;
+  }
+  
+  .feature-text {
+    @apply flex-1;
+  }
+  
+  .plan-cta {
+    @apply mt-8 block w-full;
+  }
+  
+  .plan-button {
+    @apply w-full;
+  }
+  
+  .pricing-footnote {
+    @apply mt-8 text-center text-sm text-muted-foreground;
+  }
+  
+  .contact-link {
+    @apply text-primary hover:underline;
+  }
+  
+  /* ========== 响应式优化 ========== */
+  @media (max-width: 640px) {
+    .business-section-title, .workflow-title, .pricing-title {
+      @apply text-2xl;
+    }
+    
+    .feature-description, .workflow-description, .pricing-description {
+      @apply text-base;
+    }
+    
+    .corp-feature-item {
+      @apply p-6;
+    }
+    
+    .price-amount {
+      @apply text-4xl;
+    }
+  }
+  
+  @media (min-width: 1536px) {
+    .corp-container {
+      max-width: 1440px;
+    }
   }
 }
 
+/* ========== 实用工具类 ========== */
 .sentence-case:first-letter {
   text-transform: uppercase;
+}
+
+/* 图片懒加载效果 */
+.image-fade-in {
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.image-fade-in.loaded {
+  opacity: 1;
+}
+
+/* 平滑滚动 */
+html {
+  scroll-behavior: smooth;
 }
