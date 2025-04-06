@@ -167,13 +167,13 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen flex flex-col bg-background">
         {/* Google tag (gtag.js) */}
-        <Script async src="https://www.googletagmanager.com/gtag/js?id=G-YE4EWG8EVV" strategy="afterInteractive" />
+        <Script async src="https://www.googletagmanager.com/gtag/js?id=G-N909S1YLR3" strategy="afterInteractive" />
         <Script id="google-analytics" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'G-YE4EWG8EVV');
+            gtag('config', 'G-N909S1YLR3');
           `}
         </Script>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
