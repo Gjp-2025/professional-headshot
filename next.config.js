@@ -3,6 +3,21 @@ const nextConfig = {
   experimental: {
     esmExternals: "loose",
   },
+  async redirects() {
+    return [
+      {
+        source: '/:path*',
+        has: [
+          {
+            type: 'host',
+            value: 'professionalheadshot.online',
+          },
+        ],
+        destination: 'https://www.professionalheadshot.online/:path*',
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {
