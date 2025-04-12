@@ -8,7 +8,6 @@ import { createClientComponentClient } from "@supabase/auth-helpers-nextjs";
 import disposableDomains from "disposable-email-domains";
 import { useState } from "react";
 import { SubmitHandler, useForm } from "react-hook-form";
-import { AiOutlineGoogle } from "react-icons/ai";
 import { WaitingForMagicLink } from "./WaitingForMagicLink";
 import { Mail, Clock, Info } from "lucide-react";
 
@@ -69,16 +68,7 @@ export const Login = ({
 
   console.log({ redirectUrl });
 
-  const signInWithGoogle = async () => {
-    const { data, error } = await supabase.auth.signInWithOAuth({
-      provider: "google",
-      options: {
-        redirectTo: redirectUrl,
-      },
-    });
 
-    console.log(data, error);
-  };
 
   const signInWithMagicLink = async (email: string) => {
     const { error } = await supabase.auth.signInWithOtp({
@@ -107,15 +97,6 @@ export const Login = ({
           <p className="text-xs opacity-60">
             Sign in or create an account to get started.
           </p>
-          {/* <Button
-            onClick={signInWithGoogle}
-            variant={"outline"}
-            className="font-semibold"
-          >
-            <AiOutlineGoogle size={20} />
-            Continue with Google
-          </Button>
-          <OR /> */}
 
           <form
             onSubmit={handleSubmit(onSubmit)}
@@ -185,15 +166,5 @@ export const Login = ({
         </div>
       </div>
     </>
-  );
-};
-
-export const OR = () => {
-  return (
-    <div className="flex items-center my-1">
-      <div className="border-b flex-grow mr-2 opacity-50" />
-      <span className="text-sm opacity-50">OR</span>
-      <div className="border-b flex-grow ml-2 opacity-50" />
-    </div>
   );
 };
