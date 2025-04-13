@@ -40,11 +40,11 @@ export default async function Overview() {
 
   return (
     <div className="flex flex-col gap-8 w-full">
-      {/* 顶部欢迎区域 */}
+      {/* Top Welcome Area */}
       <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
         <div>
-          <h1 className="text-3xl font-bold">欢迎回来</h1>
-          <p className="text-muted-foreground">管理您的AI模型和资源</p>
+          <h1 className="text-3xl font-bold">Welcome Back</h1>
+          <p className="text-muted-foreground">Manage your AI models and resources</p>
         </div>
         <div className="flex items-center gap-4">
           <Card className="bg-primary/5 border-primary/20">
@@ -54,18 +54,18 @@ export default async function Overview() {
             </CardContent>
           </Card>
           <Link href="/get-credits">
-            <Button size="sm">充值积分</Button>
+            <Button size="sm">Add Credits</Button>
           </Link>
         </div>
       </div>
 
-      {/* 数据统计概览区 */}
+      {/* Data Statistics Overview */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
         <Card>
           <CardHeader className="pb-2">
             <CardTitle className="text-lg flex items-center gap-2">
               <FaImages className="text-primary" />
-              <span>模型总数</span>
+              <span>Total Models</span>
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -77,7 +77,7 @@ export default async function Overview() {
           <CardHeader className="pb-2">
             <CardTitle className="text-lg flex items-center gap-2">
               <FaChartLine className="text-primary" />
-              <span>已完成模型</span>
+              <span>Completed Models</span>
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -91,7 +91,7 @@ export default async function Overview() {
           <CardHeader className="pb-2">
             <CardTitle className="text-lg flex items-center gap-2">
               <FaCoins className="text-primary" />
-              <span>可用积分</span>
+              <span>Available Credits</span>
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -99,17 +99,17 @@ export default async function Overview() {
           </CardContent>
           <CardFooter className="pt-0">
             <Link href="/get-credits" className="text-sm text-primary hover:underline">
-              获取更多积分
+              Get More Credits
             </Link>
           </CardFooter>
         </Card>
       </div>
 
-      {/* 模型展示区 */}
+      {/* Models Display Area */}
       <Card className="w-full">
         <CardHeader>
-          <CardTitle>您的模型</CardTitle>
-          <CardDescription>管理和使用您训练的AI模型</CardDescription>
+          <CardTitle>Your Models</CardTitle>
+          <CardDescription>Manage and use your trained AI models</CardDescription>
         </CardHeader>
         <CardContent>
           <ClientSideModelsList serverModels={models ?? []} />

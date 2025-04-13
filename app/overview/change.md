@@ -1,102 +1,102 @@
-# 概览页差异化改动计划
+# Overview Page Differentiation Plan
 
-## 当前状态分析
-概览页(Overview)是用户登录后的主要界面，展示用户的模型、积分和使用情况。目前页面功能完整但设计较为基础，需要进行差异化改进以提升用户体验和品牌识别度。
+## Current Status Analysis
+The Overview page is the main interface after user login, displaying the user's models, credits, and usage information. Currently, the page functionality is complete but the design is relatively basic, requiring differentiated improvements to enhance user experience and brand recognition.
 
-## 计划改动
+## Planned Changes
 
-### 1. 页面结构优化
-- [ ] 重新设计页面布局
-  - [ ] 采用卡片式设计，突出关键信息区块
-  - [ ] 优化信息层次结构，提高可读性
-  - [ ] 改进导航体验，简化用户操作路径
-- [ ] 调整组件排列
-  - [ ] 将用户模型展示区移至顶部
-  - [ ] 添加使用数据统计概览区
-  - [ ] 优化积分显示和充值入口
-- [ ] 改进响应式设计
-  - [ ] 优化移动端布局和交互
-  - [ ] 实现更智能的内容适配
-  - [ ] 添加手势操作支持
+### 1. Page Structure Optimization
+- [ ] Redesign page layout
+  - [ ] Adopt card-based design, highlighting key information blocks
+  - [ ] Optimize information hierarchy for better readability
+  - [ ] Improve navigation experience, simplify user operation paths
+- [ ] Adjust component arrangement
+  - [ ] Move user model display area to the top
+  - [ ] Add usage data statistics overview area
+  - [ ] Optimize credit display and recharge entry
+- [ ] Improve responsive design
+  - [ ] Optimize mobile layout and interaction
+  - [ ] Implement smarter content adaptation
+  - [ ] Add gesture operation support
 
-### 2. 视觉设计提升
-- [ ] 更新界面风格
-  - [ ] 应用与首页一致的深蓝色主题
-  - [ ] 添加微妙的背景图案或纹理
-  - [ ] 优化卡片设计，增加立体感
-- [ ] 改进色彩方案
-  - [ ] 使用更专业的数据可视化配色
-  - [ ] 优化状态颜色（成功、警告、错误等）
-  - [ ] 完善暗色模式适配
-- [ ] 增强视觉层次
-  - [ ] 添加微妙的阴影效果
-  - [ ] 优化间距和对齐
-  - [ ] 改进排版和字体处理
+### 2. Visual Design Enhancement
+- [ ] Update interface style
+  - [ ] Apply deep blue theme consistent with the homepage
+  - [ ] Add subtle background patterns or textures
+  - [ ] Optimize card design, increase dimensionality
+- [ ] Improve color scheme
+  - [ ] Use more professional data visualization colors
+  - [ ] Optimize status colors (success, warning, error, etc.)
+  - [ ] Refine dark mode adaptation
+- [ ] Enhance visual hierarchy
+  - [ ] Add subtle shadow effects
+  - [ ] Optimize spacing and alignment
+  - [ ] Improve typography and font treatment
 
-### 3. 功能增强
-- [ ] 添加数据概览
-  - [ ] 设计使用统计仪表板
-  - [ ] 添加模型使用趋势图表
-  - [ ] 显示积分消耗分析
-- [ ] 改进模型管理
-  - [ ] 优化模型卡片设计
-  - [ ] 添加快速操作菜单
-  - [ ] 实现拖放排序功能
-- [ ] 增加用户引导
-  - [ ] 添加新功能提示
-  - [ ] 实现上下文帮助信息
-  - [ ] 设计引导式教程
+### 3. Functionality Enhancement
+- [ ] Add data overview
+  - [ ] Design usage statistics dashboard
+  - [ ] Add model usage trend charts
+  - [ ] Display credit consumption analysis
+- [ ] Improve model management
+  - [ ] Optimize model card design
+  - [ ] Add quick action menu
+  - [ ] Implement drag and drop sorting
+- [ ] Increase user guidance
+  - [ ] Add new feature tips
+  - [ ] Implement contextual help information
+  - [ ] Design guided tutorials
 
-### 4. 内容差异化
-- [ ] 更新页面文案
-  - [ ] 重写标题和描述文本
-  - [ ] 优化按钮和链接文本
-  - [ ] 添加激励性提示信息
-- [ ] 添加辅助内容
-  - [ ] 集成使用技巧和最佳实践
-  - [ ] 添加成功案例展示
-  - [ ] 提供资源链接和教程
-- [ ] 个性化内容
-  - [ ] 基于用户行为显示相关建议
-  - [ ] 添加进度和成就系统
-  - [ ] 实现个性化欢迎信息
+### 4. Content Differentiation
+- [ ] Update page copy
+  - [ ] Rewrite titles and description text
+  - [ ] Optimize button and link text
+  - [ ] Add motivational prompts
+- [ ] Add supporting content
+  - [ ] Integrate usage tips and best practices
+  - [ ] Add success case showcases
+  - [ ] Provide resource links and tutorials
+- [ ] Personalized content
+  - [ ] Display relevant suggestions based on user behavior
+  - [ ] Add progress and achievement system
+  - [ ] Implement personalized welcome messages
 
-### 5. 代码差异化
-- [ ] 重构组件结构
-  - [ ] 重命名概览页组件类名
-  - [ ] 优化组件层次结构
-  - [ ] 改进状态管理逻辑
-- [ ] 更新样式定义
-  - [ ] 创建独特的CSS变量名
-  - [ ] 重构样式组织结构
-  - [ ] 添加独特的动画效果
-- [ ] 优化性能
-  - [ ] 实现数据缓存策略
-  - [ ] 优化组件渲染逻辑
-  - [ ] 改进数据加载流程
+### 5. Code Differentiation
+- [ ] Refactor component structure
+  - [ ] Rename overview page component class names
+  - [ ] Optimize component hierarchy
+  - [ ] Improve state management logic
+- [ ] Update style definitions
+  - [ ] Create unique CSS variable names
+  - [ ] Restructure style organization
+  - [ ] Add distinctive animation effects
+- [ ] Optimize performance
+  - [ ] Implement data caching strategy
+  - [ ] Optimize component rendering logic
+  - [ ] Improve data loading process
 
-## 技术实现要点
-1. 使用React Query优化数据获取和缓存
-2. 利用CSS Grid和Flexbox创建灵活的布局
-3. 集成Recharts或Chart.js实现数据可视化
-4. 使用Framer Motion添加流畅的过渡动画
-5. 实现响应式设计，确保在各种设备上的良好体验
+## Technical Implementation Points
+1. Use React Query to optimize data fetching and caching
+2. Utilize CSS Grid and Flexbox to create flexible layouts
+3. Integrate Recharts or Chart.js for data visualization
+4. Use Framer Motion to add smooth transition animations
+5. Implement responsive design, ensuring good experience across various devices
 
-## 预期效果
-1. 提升用户界面的专业性和品牌一致性
-2. 改善用户体验，使信息获取和操作更直观
-3. 增加页面独特性，避免与原模板相似
-4. 提高用户参与度和产品使用频率
+## Expected Results
+1. Enhance the professionalism and brand consistency of the user interface
+2. Improve user experience, making information retrieval and operations more intuitive
+3. Increase page uniqueness, avoiding similarity with the original template
+4. Increase user engagement and product usage frequency
 
-## 实现优先级
-1. 页面结构优化（高）
-2. 视觉设计提升（高）
-3. 功能增强（中）
-4. 内容差异化（中）
-5. 代码差异化（低）
+## Implementation Priority
+1. Page structure optimization (High)
+2. Visual design enhancement (High)
+3. Functionality enhancement (Medium)
+4. Content differentiation (Medium)
+5. Code differentiation (Low)
 
-## 注意事项
-- 确保数据加载和处理的性能
-- 保持与品牌风格的一致性
-- 优先考虑用户体验和易用性
-- 确保跨浏览器兼容性
+## Considerations
+- Ensure performance of data loading and processing
+- Maintain consistency with brand style
+- Prioritize user experience and usability
+- Ensure cross-browser compatibility

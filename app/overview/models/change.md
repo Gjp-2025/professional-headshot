@@ -1,51 +1,51 @@
-# 模型管理页差异化改动计划
+# Model Management Page Differentiation Plan
 
-## 当前状态分析
-模型管理页是用户创建、查看和管理AI头像模型的核心界面。目前页面功能完整但设计较为基础，需要进行差异化改进以提升用户体验和突显专业性。
+## Current Status Analysis
+The model management page is the core interface for users to create, view, and manage AI avatar models. Currently, the page functionality is complete but the design is relatively basic, requiring differentiated improvements to enhance user experience and highlight professionalism.
 
-## 计划改动
+## Planned Changes
 
-### 1. 页面结构优化
-- [ ] 重新设计模型展示布局
-  - [ ] 实现网格/列表双视图切换功能
-  - [ ] 优化模型卡片设计，突出模型预览图
-  - [ ] 添加高级筛选和排序功能
-- [ ] 改进模型详情展示
-  - [ ] 设计更直观的模型状态指示器
-  - [ ] 优化模型参数和设置的展示方式
-  - [ ] 添加使用统计和性能数据区域
-- [ ] 优化创建流程入口
-  - [ ] 设计更醒目的「创建新模型」按钮
-  - [ ] 添加快速创建模板选项
-  - [ ] 优化空状态设计（无模型时的界面）
+### 1. Page Structure Optimization
+- [ ] Redesign model display layout
+  - [ ] Implement grid/list dual view switching function
+  - [ ] Optimize model card design, highlight model preview image
+  - [ ] Add advanced filtering and sorting functions
+- [ ] Improve model details display
+  - [ ] Design more intuitive model status indicators
+  - [ ] Optimize display of model parameters and settings
+  - [ ] Add usage statistics and performance data area
+- [ ] Optimize creation process entry
+  - [ ] Design more prominent "Create New Model" button
+  - [ ] Add quick creation template options
+  - [ ] Optimize empty state design (interface when no models exist)
 
-### 2. 视觉设计提升
-- [ ] 更新界面风格
-  - [ ] 应用与品牌一致的深蓝色专业主题
-  - [ ] 为模型卡片添加精致的边框和阴影效果
-  - [ ] 优化状态颜色和图标设计
-- [ ] 改进模型预览展示
-  - [ ] 设计更专业的模型缩略图框架
-  - [ ] 添加图片加载过渡效果
-  - [ ] 优化图片质量和展示比例
-- [ ] 增强视觉反馈
-  - [ ] 添加微妙的悬停和点击动画
-  - [ ] 优化加载状态和进度指示器
-  - [ ] 改进错误和成功状态的视觉提示
+### 2. Visual Design Enhancement
+- [ ] Update interface style
+  - [ ] Apply deep blue professional theme consistent with the brand
+  - [ ] Add refined borders and shadow effects to model cards
+  - [ ] Optimize status colors and icon design
+- [ ] Improve model preview display
+  - [ ] Design more professional model thumbnail framework
+  - [ ] Add image loading transition effects
+  - [ ] Optimize image quality and display proportions
+- [ ] Enhance visual feedback
+  - [ ] Add subtle hover and click animations
+  - [ ] Optimize loading states and progress indicators
+  - [ ] Improve visual cues for error and success states
 
-### 3. 功能增强
-- [ ] 添加模型管理高级功能
-  - [ ] 实现模型比较功能
-  - [ ] 添加模型复制和变体创建功能
-  - [ ] 设计模型归档和恢复机制
-- [ ] 改进模型分析功能
-  - [ ] 添加模型使用统计图表
-  - [ ] 实现质量评分系统
-  - [ ] 提供优化建议功能
-- [ ] 增加批量操作功能
-  - [ ] 实现多选和批量删除
-  - [ ] 添加批量标签管理
-  - [ ] 设计批量导出功能
+### 3. Functionality Enhancement
+- [ ] Add advanced model management features
+  - [ ] Implement model comparison functionality
+  - [ ] Add model duplication and variant creation features
+  - [ ] Design model archiving and recovery mechanisms
+- [ ] Improve model analysis functionality
+  - [ ] Add model usage statistics charts
+  - [ ] Implement quality rating system
+  - [ ] Provide optimization suggestion features
+- [ ] Add batch operation functionality
+  - [ ] Implement multi-select and batch deletion
+  - [ ] Add batch tag management
+  - [ ] Design batch export functionality
 
 ### 4. 内容差异化
 - [ ] 更新页面文案
