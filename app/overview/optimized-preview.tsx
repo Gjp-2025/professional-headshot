@@ -67,7 +67,7 @@ export default function OptimizedOverview() {
       setModels(mockModels);
       setStats({
         totalModels: mockModels.length,
-        finishedModels: mockModels.filter(m => m.status === "finished").length,
+        finishedModels: mockModels.filter((m: any) => m.status === "finished").length,
         usageThisMonth: 5,
         usageChange: 20,
       });

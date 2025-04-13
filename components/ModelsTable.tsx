@@ -86,6 +86,5 @@ export default function ModelsTable({ models }: ModelsTableProps) {
         </Card>
       ))}
     </div>
-  )
   );
 }
