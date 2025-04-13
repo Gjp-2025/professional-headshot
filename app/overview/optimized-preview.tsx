@@ -10,10 +10,6 @@ import { FaChartLine, FaCoins, FaImages, FaCheck, FaClock, FaArrowUp, FaArrowDow
 import { Database } from "@/types/supabase";
 import { modelRowWithSamples } from "@/types/utils";
 import { Icons } from "@/components/icons";
-
-// Professional Headshot AI Dashboard - Client Component
-
-// Professional Headshot AI Dashboard
 export default function OptimizedOverview() {
   // Mock data
   const [credits, setCredits] = useState({ credits: 10 });
