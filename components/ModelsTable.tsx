@@ -1,84 +1,91 @@
 "use client";
 
-import {
-  Table,
-  TableBody,
-  TableCell,
-  TableHead,
-  TableHeader,
-  TableRow,
-} from "@/components/ui/table";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
+import { Card, CardContent } from "@/components/ui/card";
 
 import { Database } from "@/types/supabase";
 import { Icons } from "./icons";
 import { useRouter } from "next/navigation";
 import { modelRowWithSamples } from "@/types/utils";
+import { FaCheck, FaClock } from "react-icons/fa";
+
 
 type ModelsTableProps = {
   models: modelRowWithSamples[];
 };
 
-export default async function ModelsTable({ models }: ModelsTableProps) {
+export default function ModelsTable({ models }: ModelsTableProps) {
   const router = useRouter();
   const handleRedirect = (id: number) => {
     router.push(`/overview/models/${id}`);
   };
 
   return (
-    <div className="rounded-md border">
-      <Table className="w-full">
-        <TableHeader>
-          <TableRow>
-            <TableHead>Name</TableHead>
-            <TableHead>Status</TableHead>
-            <TableHead>Type</TableHead>
-            <TableHead>Samples</TableHead>
-          </TableRow>
-        </TableHeader>
-        <TableBody>
-          {models?.map((model) => (
-            <TableRow
-              key={model.modelId}
-              onClick={() => handleRedirect(model.id)}
-              className="cursor-pointer h-16"
-            >
-              <TableCell className="font-medium">{model.name}</TableCell>
-              <TableCell>
-                <div>
-                  <Badge
-                    className="flex gap-2 items-center w-min"
-                    variant={
-                      model.status === "finished" ? "default" : "secondary"
-                    }
-                  >
-                    {model.status === "processing" ? "training" : model.status }
-                    {model.status === "processing" && (
-                      <Icons.spinner className="h-4 w-4 animate-spin" />
-                    )}
-                  </Badge>
-                </div>
-              </TableCell>
-              <TableCell>{model.type}</TableCell>
-              <TableCell>
-                <div className="flex gap-2 flex-shrink-0 items-center">
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      {models?.map((model) => (
+        <Card 
+          key={model.modelId}
+          onClick={() => handleRedirect(model.id)}
+          className="cursor-pointer hover:shadow-md transition-shadow duration-300 overflow-hidden"
+        >
+          <div className="relative h-40 bg-secondary/30 overflow-hidden">
+            <div className="flex gap-1 absolute top-0 left-0 right-0 p-3 bg-gradient-to-b from-black/30 to-transparent">
+              <Badge
+                className="flex gap-2 items-center"
+                variant={
+                  model.status === "finished" ? "default" : "secondary"
+                }
+              >
+                {model.status === "processing" ? (
+                  <>
+                    <FaClock className="h-3 w-3" />
+                    Training
+                    <Icons.spinner className="h-3 w-3 animate-spin" />
+                  </>
+                ) : model.status === "finished" ? (
+                  <>
+                    <FaCheck className="h-3 w-3" />
+                    Completed
+                  </>
+                ) : (
+                  model.status
+                )}
+              </Badge>
+              <Badge variant="outline" className="bg-white/80">
+                {model.type}
+              </Badge>
+            </div>
+            
+            <div className="absolute inset-0 flex items-center justify-center">
+              {model.samples.length > 0 ? (
+                <div className="flex -space-x-4 overflow-hidden p-4">
                   {model.samples.slice(0, 3).map((sample) => (
-                    <Avatar key={sample.id}>
+                    <Avatar key={sample.id} className="h-20 w-20 border-2 border-white">
                       <AvatarImage src={sample.uri} className="object-cover" />
                     </Avatar>
                   ))}
                   {model.samples.length > 3 && (
-                    <Badge className="rounded-full h-10" variant={"outline"}>
+                    <div className="flex items-center justify-center h-20 w-20 rounded-full bg-primary/10 border-2 border-white text-primary font-medium">
                       +{model.samples.length - 3}
-                    </Badge>
+                    </div>
                   )}
                 </div>
-              </TableCell>
-            </TableRow>
-          ))}
-        </TableBody>
-      </Table>
+              ) : (
+                <div className="text-muted-foreground">No sample images</div>
+              )}
+            </div>
+          </div>
+          
+          <CardContent className="p-4">
+            <h3 className="font-medium text-lg truncate">{model.name}</h3>
+            <p className="text-sm text-muted-foreground mt-1">
+              {model.samples.length} sample images
+            </p>
+          </CardContent>
+        </Card>
+      ))}
     </div>
+  )
   );
 }

@@ -19,10 +19,13 @@ export default async function RootLayout({
     return <Login />;
   }
 
-  // Updated to ensure compatibility with new layout
+  // 优化布局，增加背景效果和响应式设计
   return (
-    <div className="flex w-full flex-col px-4 lg:px-40 py-6">
-      {children}
+    <div className="min-h-screen bg-gradient-to-b from-primary/5 to-transparent">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        {children}
+      </div>
     </div>
   );
+
 }

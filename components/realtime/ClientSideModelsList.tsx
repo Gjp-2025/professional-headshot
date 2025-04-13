@@ -60,11 +60,10 @@ export default function ClientSideModelsList({
     <div id="train-model-container" className="w-full">
       {models && models.length > 0 && (
         <div className="flex flex-col gap-4">
-          <div className="flex flex-row gap-4 w-full justify-between items-center text-center">
-            <h1>Your models</h1>
+          <div className="flex justify-end mb-2">
             <Link href={packsIsEnabled ? "/overview/packs" : "/overview/models/train/raw-tune"} className="w-fit">
-              <Button size={"sm"}>
-                Train model
+              <Button size={"sm"} className="bg-primary hover:bg-primary/90">
+                <FaImages className="mr-2" /> Train New Model
               </Button>
             </Link>
           </div>
@@ -72,14 +71,19 @@ export default function ClientSideModelsList({
         </div>
       )}
       {models && models.length === 0 && (
-        <div className="flex flex-col gap-4 items-center">
-          <FaImages size={64} className="text-gray-500" />
-          <h1 className="text-2xl">
-            Get started by training your first model.
+        <div className="flex flex-col gap-6 items-center py-10">
+          <FaImages size={80} className="text-primary/50" />
+          <h1 className="text-2xl font-medium text-center">
+            Start training your first AI model
           </h1>
-          <div>
+          <p className="text-muted-foreground text-center max-w-md">
+            Upload your photos, train a personalized AI model, and create AI headshots unique to you
+          </p>
+          <div className="mt-2">
             <Link href={packsIsEnabled ? "/overview/packs" : "/overview/models/train/raw-tune"}>
-              <Button size={"lg"}>Train model</Button>
+              <Button size={"lg"} className="bg-primary hover:bg-primary/90">
+                <FaImages className="mr-2" /> Train Model
+              </Button>
             </Link>
           </div>
         </div>
