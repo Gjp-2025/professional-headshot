@@ -14,13 +14,16 @@ import CTASection from "@/components/homepage/CTASection"
 export const dynamic = "force-dynamic"
 
 export default async function Index() {
-  const supabase = createServerComponentClient({ cookies })
+  // CURSOR: 改动：新增无 Supabase 环境变量时的容错，默认视为未登录；原因：方便在本地未配置 Supabase 时也能访问主页
+  const canUseSupabase = Boolean(process.env.NEXT_PUBLIC_SUPABASE_URL) && Boolean(process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY)
+  let isLoggedIn = false
+  if (canUseSupabase) {
+    const supabase = createServerComponentClient({ cookies })
+    const { data: { user } } = await supabase.auth.getUser()
+    isLoggedIn = Boolean(user)
+  }
 
-  const {
-    data: { user },
-  } = await supabase.auth.getUser()
-
-  if (user) {
+  if (isLoggedIn) {
     return redirect("/overview")
   }
 

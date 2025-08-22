@@ -25,7 +25,9 @@ export const EnhancedLogin = ({
   host: string | null;
   searchParams?: { [key: string]: string | string[] | undefined };
 }) => {
-  const supabase = createClientComponentClient<Database>();
+  // CURSOR: 改动：在客户端根据环境变量决定是否初始化 Supabase 客户端；原因：本地无环境变量时保证组件可渲染
+  const canUseSupabase = Boolean(process.env.NEXT_PUBLIC_SUPABASE_URL) && Boolean(process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY);
+  const supabase = canUseSupabase ? createClientComponentClient<Database>() : null;
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isMagicLinkSent, setIsMagicLinkSent] = useState(false);
   const { toast } = useToast();
@@ -70,6 +72,9 @@ export const EnhancedLogin = ({
   const redirectUrl = `${protocol}://${host}/auth/callback`;
 
   const signInWithMagicLink = async (email: string) => {
+    if (!supabase) {
+      throw new Error("Supabase is not configured locally");
+    }
     const { error } = await supabase.auth.signInWithOtp({
       email,
       options: {

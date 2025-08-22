@@ -11,14 +11,16 @@ export default async function LoginPage({
 }: {
   searchParams?: { [key: string]: string | string[] | undefined };
 }) {
-  const supabase = createServerComponentClient<Database>({ cookies });
-
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-
-  if (user) {
-    redirect("/");
+  // CURSOR: 改动：本地未配置 Supabase 时跳过服务端 Supabase 初始化；原因：避免缺少环境变量导致 500 报错
+  const canUseSupabase = Boolean(process.env.NEXT_PUBLIC_SUPABASE_URL) && Boolean(process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY);
+  if (canUseSupabase) {
+    const supabase = createServerComponentClient<Database>({ cookies });
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
+    if (user) {
+      redirect("/");
+    }
   }
 
   const headersList = headers();
