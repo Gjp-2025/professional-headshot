@@ -1,7 +1,7 @@
 import { createServerComponentClient } from "@supabase/auth-helpers-nextjs";
 import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
-import { Database } from "../../types/supabase";
+import { Database } from "@/types/supabase";
 import { EnhancedLogin } from "./components/EnhancedLogin";
 
 export const dynamic = "force-dynamic";

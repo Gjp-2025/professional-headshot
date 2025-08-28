@@ -1,0 +1,304 @@
+{
+  "common": {
+    "loading": "로딩 중...",
+    "submit": "제출",
+    "cancel": "취소",
+    "save": "저장",
+    "delete": "삭제",
+    "edit": "편집",
+    "close": "닫기",
+    "continue": "계속",
+    "back": "뒤로",
+    "next": "다음",
+    "previous": "이전",
+    "search": "검색",
+    "filter": "필터",
+    "sort": "정렬",
+    "refresh": "새로고침",
+    "upload": "업로드",
+    "download": "다운로드",
+    "share": "공유",
+    "copy": "복사",
+    "paste": "붙여넣기",
+    "cut": "잘라내기",
+    "undo": "실행취소",
+    "redo": "다시실행",
+    "yes": "예",
+    "no": "아니오",
+    "ok": "확인",
+    "error": "오류",
+    "success": "성공",
+    "warning": "경고",
+    "info": "정보",
+    "credits": "크레딧",
+    "switchLanguage": "언어 변경",
+    "inspectingImage": "이미지 검사 중...",
+    "imageLooksGood": "✓ 이미지가 양호합니다"
+  },
+  "nav": {
+    "home": "홈",
+    "login": "로그인",
+    "getCredits": "크레딧 얻기",
+    "feedback": "피드백",
+    "packs": "팩",
+    "logout": "로그아웃",
+    "createHeadshots": "헤드샷 만들기"
+  },
+  "hero": {
+    "badge": "프리미엄 전문 헤드샷 생성기",
+    "title": "<highlight>비즈니스 & 링크드인</highlight>용 전문 헤드샷",
+    "description": "AI로 멋진 기업 헤드샷과 링크드인 프로필 사진을 만드세요. 몇 분 안에 전문적인 비즈니스 포트레이트를 얻고 당신의 전문적 브랜드를 향상시키세요.",
+    "cta": "전문 헤드샷 만들기"
+  },
+  "features": {
+    "badge": "전문 특성",
+    "title": "기업급 전문 헤드샷",
+    "subtitle": "스튜디오 품질 비즈니스 포트레이트로 전문적 이미지를 높이는 데 필요한 모든 것",
+    "professional": {
+      "title": "전문 비즈니스 스타일",
+      "description": "기업 환경과 링크드인 프로필을 위해 맞춤 제작"
+    },
+    "fast": {
+      "title": "스튜디오 품질 결과",
+      "description": "임원 프로필에 완벽한 전문급 사진"
+    },
+    "affordable": {
+      "title": "신속한 처리",
+      "description": "20분 이내에 전문 헤드샷을 받으세요"
+    },
+    "variety": {
+      "title": "완전한 상업적 권리",
+      "description": "모든 비즈니스 및 마케팅 요구에 헤드샷을 사용하세요"
+    },
+    "quality": {
+      "title": "다양한 변형",
+      "description": "다양성을 위해 다른 포즈와 배경을 생성합니다"
+    },
+    "aiPowered": {
+      "title": "AI 기반 우수성",
+      "description": "최첨단 AI가 일관된 전문적 품질을 보장합니다"
+    }
+  },
+  "process": {
+    "badge": "간단한 프로세스",
+    "title": "전문 헤드샷 생성 프로세스",
+    "subtitle": "우리의 AI 기술은 3가지 간단한 단계로 당신의 사진을 전문 헤드샷으로 변환하여 비즈니스 요구에 완벽한 다양한 스타일을 제공합니다.",
+    "upload": {
+      "title": "전문 사진 업로드",
+      "description": "4-10장의 고품질 사진을 제출하세요: 정면, 측면 프로필, 다양한 표정. 좋은 조명과 얼굴의 선명한 시인성을 확보하세요."
+    },
+    "train": {
+      "title": "AI 처리",
+      "description": "우리의 고급 AI가 얼굴 특징을 분석하고 전문 모델을 생성합니다. 처리는 일반적으로 20분이 소요됩니다."
+    },
+    "generate": {
+      "title": "전문 헤드샷 받기",
+      "description": "다양한 비즈니스 시나리오에 완벽한 다른 스타일, 배경, 포즈의 여러 세트 전문 헤드샷을 받으세요."
+    }
+  },
+  "pricing": {
+    "badge": "전문 가격",
+    "title": "<highlight>합리적인 가격</highlight>의 프리미엄 비즈니스 헤드샷",
+    "description": "전문 기업 사진작가들은 비즈니스 헤드샷 세션에 300-600달러를 청구합니다. 우리의 AI는 전통적인 비용의 일부분으로 링크드인과 기업 사용을 위한 스튜디오 품질의 전문 헤드샷을 제공합니다.",
+    "credit": "크레딧",
+    "credits": "크레딧",
+    "oneTime": "일회성 구매",
+    "popular": "가장 인기",
+    "bestValue": "최고 가치",
+    "getStarted": "시작하기",
+    "perCredit": "크레딧당",
+    "starter": {
+      "title": "비즈니스 스타터",
+      "price": "1크레딧",
+      "description": "링크드인 프로필 업그레이드가 필요한 전문가에게 완벽.",
+      "features": "4장의 전문 비즈니스 헤드샷",
+      "button": "비즈니스 스타터 선택"
+    },
+    "standard": {
+      "title": "기업 표준",
+      "price": "3크레딧",
+      "description": "여러 전문 헤드샷 옵션이 필요한 임원에게 이상적.",
+      "features": "12장의 프리미엄 비즈니스 포트레이트",
+      "button": "기업 표준 선택"
+    },
+    "premium": {
+      "title": "임원 프리미엄",
+      "price": "5크레딧",
+      "description": "비즈니스 리더를 위한 완전한 전문 이미지 솔루션.",
+      "features": "20장의 임원급 기업 헤드샷",
+      "button": "임원 프리미엄 선택"
+    },
+    "footnote": "모든 플랜에는 7일 만족 보장이 포함됩니다. 맞춤 플랜이 필요하신가요?",
+    "contactSales": "영업팀 연락",
+    "features": {
+      "highRes": "고해상도 이미지",
+      "commercial": "상업적 사용권",
+      "styles": "다양한 전문 스타일",
+      "backgrounds": "다양한 배경",
+      "retouching": "AI 기반 보정",
+      "fastDelivery": "빠른 배송"
+    }
+  },
+  "testimonials": {
+    "title": "고객 후기",
+    "subtitle": "우리의 AI 헤드샷 서비스를 신뢰하는 수천 명의 전문가들과 함께하세요"
+  },
+  "faq": {
+    "badge": "전문 지원",
+    "title": "자주 묻는 질문",
+    "subtitle": "우리의 전문 헤드샷 서비스와 AI 기술에 대한 일반적인 질문에 대한 답변을 찾아보세요."
+  },
+  "cta": {
+    "title": "전문 헤드샷을 받을 준비가 되셨나요?",
+    "subtitle": "링크드인과 비즈니스 프로필을 업그레이드한 수천 명의 전문가들과 함께하세요",
+    "button": "지금 만들기 시작"
+  },
+  "login": {
+    "title": "환영합니다",
+    "subtitle": "로그인하거나 계정을 만들어 시작하세요.",
+    "email": "이메일 주소",
+    "continueWithEmail": "이메일로 계속",
+    "emailSent": "이메일 발송됨",
+    "emailSentDescription": "로그인을 위한 매직 링크를 이메일함에서 확인해주세요.",
+    "errorTitle": "문제가 발생했습니다",
+    "errorDescription": "다시 시도해주세요. 문제가 지속되면 hello@tryleap.ai로 문의해주세요",
+    "emailRequired": "로그인하려면 이메일이 필요합니다",
+    "emailInvalid": "유효한 이메일을 입력해주세요",
+    "emailNoPlus": "'+'가 포함된 이메일 주소는 허용되지 않습니다",
+    "emailNotDisposable": "영구적인 이메일 주소를 사용해주세요",
+    "brandTitle": "비즈니스 & 링크드인용 전문 헤드샷",
+    "brandDescription": "AI로 멋진 기업 헤드샷과 링크드인 프로필 사진을 만드세요. 몇 분 안에 전문적인 비즈니스 포트레이트를 얻을 수 있습니다.",
+    "feature1": "몇 분 만에 전문적 품질",
+    "feature2": "여러 스타일과 배경",
+    "feature3": "링크드인과 비즈니스 프로필에 완벽",
+    "secureLoginTitle": "보안 로그인",
+    "secureLoginDescription": "안전한 비밀번호 없는 인증을 사용합니다. 안전하게 로그인할 수 있는 매직 링크를 이메일로 보내드립니다.",
+    "tips": {
+      "title": "이메일 인증 팁",
+      "inbox": "받은편지함에서 \"Supabase Auth\"로부터의 이메일을 찾아보세요",
+      "delay": "피크 시간 동안 이메일이 몇 분 지연될 수 있습니다",
+      "spam": "이메일이 보이지 않으면 스팸/정크 폴더를 확인하는 것을 잊지 마세요"
+    }
+  },
+  "waitingForMagicLink": {
+    "title": "이메일을 확인해주세요",
+    "description": "로그인을 위한 매직 링크를 보내드렸습니다.",
+    "noEmail": "이메일을 받지 못하셨나요?",
+    "resend": "재전송",
+    "backToLogin": "로그인으로 돌아가기"
+  },
+  "loginFailed": {
+    "title": "로그인 실패",
+    "description": "로그인에 문제가 있었습니다. 다시 시도해주세요.",
+    "tryAgain": "다시 시도"
+  },
+  "overview": {
+    "title": "당신의 전문 헤드샷",
+    "subtitle": "AI 생성 전문 헤드샷과 모델을 관리하세요",
+    "noModels": "모델을 찾을 수 없습니다. 첫 번째 헤드샷 모델을 만들어 시작하세요.",
+    "createModel": "새 모델 만들기",
+    "generating": "생성 중...",
+    "completed": "완료됨",
+    "failed": "실패",
+    "processing": "처리 중",
+    "userNotFound": "사용자를 찾을 수 없습니다",
+    "welcomeBack": "돌아오신 것을 환영합니다",
+    "manageResources": "AI 모델과 리소스를 관리하세요",
+    "addCredits": "크레딧 추가",
+    "totalModels": "총 모델 수",
+    "completedModels": "완료된 모델",
+    "availableCredits": "사용 가능한 크레딧",
+    "getMoreCredits": "더 많은 크레딧 얻기",
+    "yourModels": "당신의 모델",
+    "manageModels": "훈련된 AI 모델을 관리하고 사용하세요",
+    "trainNewModel": "새 모델 훈련",
+    "startTraining": "첫 번째 AI 모델 훈련 시작",
+    "uploadPhotosDescription": "사진을 업로드하고 개인화된 AI 모델을 훈련시켜 당신만의 AI 헤드샷을 만드세요",
+    "trainModel": "모델 훈련",
+    "training": "훈련 중",
+    "noSampleImages": "샘플 이미지 없음",
+    "sampleImages": "샘플 이미지"
+  },
+  "trainModel": {
+    "title": "헤드샷 모델 훈련",
+    "subtitle": "사진을 업로드하여 개인화된 AI 모델을 만드세요",
+    "uploadInstructions": "4-10장의 선명한 자신의 사진을 업로드하세요",
+    "selectPack": "스타일 팩 선택",
+    "startTraining": "훈련 시작",
+    "uploading": "업로드 중...",
+    "training": "훈련 진행 중..."
+  },
+  "feedback": {
+    "title": "피드백",
+    "subtitle": "서비스 개선에 도움을 주세요",
+    "description": "고객님의 피드백은 서비스를 지속적으로 개선하고 향상시키는 데 도움이 되므로 매우 소중합니다.",
+    "metaDescription": "고객님의 의견을 소중히 여깁니다. 피드백, 제안 또는 질문을 공유해 주세요.",
+    "otherMethods": "기타 연락 방법",
+    "urgentContact": "긴급한 문제가 있거나 직접 연락이 필요한 경우 다음을 통해 문의하실 수 있습니다:",
+    "emailLabel": "이메일",
+    "formDescription": "고객님의 의견을 매우 소중히 여깁니다. 언제든지 피드백을 남겨주세요.",
+    "nameLabel": "이름 (선택사항)",
+    "namePlaceholder": "성함",
+    "emailFormLabel": "이메일 (선택사항)",
+    "emailPlaceholder": "이메일 주소",
+    "message": "메시지",
+    "messagePlaceholder": "생각, 제안 또는 질문을 공유해 주세요...",
+    "send": "피드백 제출",
+    "submitting": "제출 중...",
+    "successTitle": "제출 성공!",
+    "successDescription": "피드백 감사합니다. 가능한 한 빠르게 처리하겠습니다.",
+    "errorTitle": "제출 실패",
+    "errorDescription": "피드백 제출 중 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.",
+    "thankYou": "피드백 감사합니다!",
+    "error": "피드백 전송에 실패했습니다. 다시 시도해주세요."
+  },
+  "credits": {
+    "title": "크레딧 얻기",
+    "subtitle": "전문 헤드샷 생성을 위한 크레딧을 구매하세요",
+    "balance": "크레딧 잔액",
+    "purchase": "크레딧 구매",
+    "creditUsage": "각 헤드샷 생성마다 1크레딧 사용"
+  },
+  "footer": {
+    "description": "비즈니스와 링크드인 프로필을 위한 전문 AI 기반 헤드샷.",
+    "company": "회사",
+    "product": "제품",
+    "support": "지원",
+    "legal": "법적사항",
+    "privacy": "개인정보 보호정책",
+    "terms": "서비스 약관",
+    "contact": "문의하기",
+    "about": "회사 소개"
+  },
+  "metadata": {
+    "title": "전문 AI 헤드샷 | 비즈니스 & 링크드인 사진",
+    "description": "AI로 멋진 전문 헤드샷을 만드세요. 링크드인 프로필, 명함, 기업 웹사이트에 완벽합니다. 몇 분 안에 스튜디오 품질의 결과를."
+  },
+  "errors": {
+    "pleaseEnterValidEmail": "유효한 이메일 주소를 입력해주세요",
+    "messageCannotBeEmpty": "메시지는 비어있을 수 없습니다",
+    "onlyLettersAndSpaces": "문자와 공백만 허용됩니다",
+    "errorFetchingPacks": "팩 가져오기 오류",
+    "unknownError": "알 수 없는 오류",
+    "unknownErrorOccurred": "알 수 없는 오류가 발생했습니다.",
+    "tooManyImages": "이미지가 너무 많습니다",
+    "duplicateFileNames": "중복된 파일 이름",
+    "imagesExceedSizeLimit": "이미지가 크기 제한을 초과합니다",
+    "imagesSelected": "이미지가 선택되었습니다",
+    "notEnoughCredits": "크레딧이 부족합니다",
+    "modelQueuedForTraining": "모델이 학습 대기열에 추가되었습니다",
+    "failedToInspectImage": "이미지 검사에 실패했습니다"
+  },
+  "imageInspection": {
+    "selfie": "셀카",
+    "imageIsBlurry": "이미지가 흐립니다",
+    "multiplePeople": "여러 명",
+    "imageNotCloseUp": "이미지가 클로즈업이 아닙니다",
+    "wearingSunglasses": "선글라스 착용",
+    "wearingHat": "모자 착용",
+    "funnyFace": "우스운 표정",
+    "detected": "감지됨",
+    "expected": "예상",
+    "preview": "미리보기"
+  }
+}

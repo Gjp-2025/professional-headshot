@@ -1,0 +1,304 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "continue": "Continue",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "refresh": "Refresh",
+    "upload": "Upload",
+    "download": "Download",
+    "share": "Share",
+    "copy": "Copy",
+    "paste": "Paste",
+    "cut": "Cut",
+    "undo": "Undo",
+    "redo": "Redo",
+    "yes": "Yes",
+    "no": "No",
+    "ok": "OK",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Info",
+    "credits": "Credits",
+    "switchLanguage": "Switch language",
+    "inspectingImage": "Inspecting image...",
+    "imageLooksGood": "✓ Image looks good"
+  },
+  "nav": {
+    "home": "Home",
+    "login": "Login",
+    "getCredits": "Get Credits",
+    "feedback": "Feedback",
+    "packs": "Packs",
+    "logout": "Log out",
+    "createHeadshots": "Create headshots"
+  },
+  "hero": {
+    "badge": "PREMIUM PROFESSIONAL HEADSHOT GENERATOR",
+    "title": "Professional Headshots for <highlight>Business & LinkedIn</highlight>",
+    "description": "Create stunning corporate headshots and LinkedIn profile pictures with AI. Get professional business portraits in minutes that enhance your professional brand.",
+    "cta": "Create your professional headshots"
+  },
+  "features": {
+    "badge": "Professional Features",
+    "title": "Enterprise-Grade Professional Headshots",
+    "subtitle": "Everything you need to elevate your professional image with studio-quality business portraits",
+    "professional": {
+      "title": "Professional Business Style",
+      "description": "Tailored for corporate environments and LinkedIn profiles"
+    },
+    "fast": {
+      "title": "Studio Quality Output",
+      "description": "Professional-grade photos perfect for executive profiles"
+    },
+    "affordable": {
+      "title": "Rapid Turnaround",
+      "description": "Get your professional headshots within 20 minutes"
+    },
+    "variety": {
+      "title": "Full Commercial Rights",
+      "description": "Use your headshots for all business and marketing needs"
+    },
+    "quality": {
+      "title": "Multiple Variations",
+      "description": "Generate different poses and backgrounds for versatility"
+    },
+    "aiPowered": {
+      "title": "AI-Powered Excellence",
+      "description": "Cutting-edge AI ensures consistent professional quality"
+    }
+  },
+  "process": {
+    "badge": "Simple Process",
+    "title": "Professional Headshot Creation Process",
+    "subtitle": "Our AI technology transforms your photos into professional headshots in three simple steps, delivering multiple styles perfect for your business needs.",
+    "upload": {
+      "title": "Upload Professional Photos",
+      "description": "Submit 4-10 high-quality photos: front-facing, side profiles, and various expressions. Ensure good lighting and clear facial visibility."
+    },
+    "train": {
+      "title": "AI Processing",
+      "description": "Our advanced AI analyzes facial features and creates a professional model. Processing typically takes 20 minutes."
+    },
+    "generate": {
+      "title": "Receive Professional Headshots",
+      "description": "Get multiple sets of professional headshots with different styles, backgrounds, and poses, perfect for various business scenarios."
+    }
+  },
+  "pricing": {
+    "badge": "Professional Pricing",
+    "title": "Premium Business Headshots at <highlight>Affordable Rates</highlight>",
+    "description": "Professional corporate photographers charge $300-$600 for business headshot sessions. Our AI delivers studio-quality professional headshots for LinkedIn and corporate use at a fraction of the cost.",
+    "credit": "Credit",
+    "credits": "Credits",
+    "oneTime": "One-time purchase",
+    "popular": "Most Popular",
+    "bestValue": "Best Value",
+    "getStarted": "Get Started",
+    "perCredit": "per credit",
+    "starter": {
+      "title": "Business Starter",
+      "price": "1 Credit",
+      "description": "Perfect for professionals needing a LinkedIn profile upgrade.",
+      "features": "4 Professional Business Headshots",
+      "button": "Choose Business Starter"
+    },
+    "standard": {
+      "title": "Corporate Standard",
+      "price": "3 Credits",
+      "description": "Ideal for executives requiring multiple professional headshot options.",
+      "features": "12 Premium Business Portraits",
+      "button": "Choose Corporate Standard"
+    },
+    "premium": {
+      "title": "Executive Premium",
+      "price": "5 Credits",
+      "description": "Complete professional image solution for business leaders.",
+      "features": "20 Executive-Grade Corporate Headshots",
+      "button": "Choose Executive Premium"
+    },
+    "footnote": "All plans include a 7-day satisfaction guarantee. Need a custom plan?",
+    "contactSales": "Contact sales",
+    "features": {
+      "highRes": "High-resolution images",
+      "commercial": "Commercial usage rights",
+      "styles": "Multiple professional styles",
+      "backgrounds": "Various backgrounds",
+      "retouching": "AI-powered retouching",
+      "fastDelivery": "Fast delivery"
+    }
+  },
+  "testimonials": {
+    "title": "What Our Customers Say",
+    "subtitle": "Join thousands of professionals who trust our AI headshot service"
+  },
+  "faq": {
+    "badge": "Professional Support",
+    "title": "Frequently Asked Questions",
+    "subtitle": "Find answers to common questions about our professional headshot service and AI technology."
+  },
+  "cta": {
+    "title": "Ready to Get Professional Headshots?",
+    "subtitle": "Join thousands of professionals who have upgraded their LinkedIn and business profiles",
+    "button": "Start Creating Now"
+  },
+  "login": {
+    "title": "Welcome",
+    "subtitle": "Sign in or create an account to get started.",
+    "email": "Your email address",
+    "continueWithEmail": "Continue with Email",
+    "emailSent": "Email sent",
+    "emailSentDescription": "Check your inbox for a magic link to sign in.",
+    "errorTitle": "Something went wrong",
+    "errorDescription": "Please try again, if the problem persists, contact us at hello@tryleap.ai",
+    "emailRequired": "Email is required to sign in",
+    "emailInvalid": "Please enter a valid email",
+    "emailNoPlus": "Email addresses with a '+' are not allowed",
+    "emailNotDisposable": "Please use a permanent email address",
+    "brandTitle": "Professional Headshots for Business & LinkedIn",
+    "brandDescription": "Create stunning corporate headshots and LinkedIn profile pictures with AI. Get professional business portraits in minutes.",
+    "feature1": "Professional quality in minutes",
+    "feature2": "Multiple styles and backgrounds", 
+    "feature3": "Perfect for LinkedIn and business profiles",
+    "secureLoginTitle": "Secure Login",
+    "secureLoginDescription": "We use secure, passwordless authentication. You'll receive a magic link via email to sign in safely.",
+    "tips": {
+      "title": "Email Verification Tips",
+      "inbox": "Look for an email from \"Supabase Auth\" in your inbox",
+      "delay": "During peak times, emails may be delayed by a few minutes",
+      "spam": "Don't forget to check your spam/junk folder if you don't see it"
+    }
+  },
+  "waitingForMagicLink": {
+    "title": "Check your email",
+    "description": "We've sent you a magic link to sign in.",
+    "noEmail": "Didn't receive an email?",
+    "resend": "Resend",
+    "backToLogin": "Back to login"
+  },
+  "loginFailed": {
+    "title": "Login Failed",
+    "description": "There was an issue with your login. Please try again.",
+    "tryAgain": "Try Again"
+  },
+  "overview": {
+    "title": "Your Professional Headshots",
+    "subtitle": "Manage your AI-generated professional headshots and models",
+    "noModels": "No models found. Start by creating your first headshot model.",
+    "createModel": "Create New Model",
+    "generating": "Generating...",
+    "completed": "Completed",
+    "failed": "Failed",
+    "processing": "Processing",
+    "userNotFound": "User not found",
+    "welcomeBack": "Welcome Back",
+    "manageResources": "Manage your AI models and resources",
+    "addCredits": "Add Credits",
+    "totalModels": "Total Models",
+    "completedModels": "Completed Models",
+    "availableCredits": "Available Credits",
+    "getMoreCredits": "Get More Credits",
+    "yourModels": "Your Models",
+    "manageModels": "Manage and use your trained AI models",
+    "trainNewModel": "Train New Model",
+    "startTraining": "Start training your first AI model",
+    "uploadPhotosDescription": "Upload your photos, train a personalized AI model, and create AI headshots unique to you",
+    "trainModel": "Train Model",
+    "training": "Training",
+    "noSampleImages": "No sample images",
+    "sampleImages": "sample images"
+  },
+  "trainModel": {
+    "title": "Train Your Headshot Model",
+    "subtitle": "Upload photos to create your personalized AI model",
+    "uploadInstructions": "Upload 4-10 clear photos of yourself",
+    "selectPack": "Select Style Pack",
+    "startTraining": "Start Training",
+    "uploading": "Uploading...",
+    "training": "Training in progress..."
+  },
+  "feedback": {
+    "title": "Feedback",
+    "subtitle": "Help us improve our service",
+    "description": "We greatly value your feedback as it helps us to continuously improve and enhance our services.",
+    "metaDescription": "We value your opinion. Share your feedback, suggestions, or questions with us.",
+    "otherMethods": "Other Contact Methods",
+    "urgentContact": "If you have an urgent issue or need direct contact, you can reach us through:",
+    "emailLabel": "Email",
+    "formDescription": "We highly value your opinion. Please feel free to provide your feedback.",
+    "nameLabel": "Name (Optional)",
+    "namePlaceholder": "Your name",
+    "emailFormLabel": "Email (Optional)",
+    "emailPlaceholder": "Your email",
+    "message": "Message",
+    "messagePlaceholder": "Please share your thoughts, suggestions, or questions...",
+    "send": "Submit Feedback",
+    "submitting": "Submitting...",
+    "successTitle": "Submission successful!",
+    "successDescription": "Thank you for your feedback, we will process it as soon as possible.",
+    "errorTitle": "Submission failed",
+    "errorDescription": "An error occurred while submitting feedback. Please try again later.",
+    "thankYou": "Thank you for your feedback!",
+    "error": "Failed to send feedback. Please try again."
+  },
+  "credits": {
+    "title": "Get Credits",
+    "subtitle": "Purchase credits to generate professional headshots",
+    "balance": "Credit Balance",
+    "purchase": "Purchase Credits",
+    "creditUsage": "Each headshot generation uses 1 credit"
+  },
+  "footer": {
+    "description": "Professional AI-powered headshots for business and LinkedIn profiles.",
+    "company": "Company",
+    "product": "Product",
+    "support": "Support",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "contact": "Contact Us",
+    "about": "About Us"
+  },
+  "metadata": {
+    "title": "Professional AI Headshots | Business & LinkedIn Photos",
+    "description": "Create stunning professional headshots with AI. Perfect for LinkedIn profiles, business cards, and corporate websites. Studio-quality results in minutes."
+  },
+  "errors": {
+    "pleaseEnterValidEmail": "Please enter a valid email address",
+    "messageCannotBeEmpty": "Message cannot be empty",
+    "onlyLettersAndSpaces": "Only letters and spaces are allowed",
+    "errorFetchingPacks": "Error fetching packs",
+    "unknownError": "Unknown error",
+    "unknownErrorOccurred": "An unknown error occurred.",
+    "tooManyImages": "Too many images",
+    "duplicateFileNames": "Duplicate file names",
+    "imagesExceedSizeLimit": "Images exceed size limit",
+    "imagesSelected": "Images selected",
+    "notEnoughCredits": "Not enough credits",
+    "modelQueuedForTraining": "Model queued for training",
+    "failedToInspectImage": "Failed to inspect image"
+  },
+  "imageInspection": {
+    "selfie": "Selfie",
+    "imageIsBlurry": "Image is blurry",
+    "multiplePeople": "Multiple people",
+    "imageNotCloseUp": "Image is not a close-up",
+    "wearingSunglasses": "Wearing sunglasses",
+    "wearingHat": "Wearing hat",
+    "funnyFace": "Funny face",
+    "detected": "Detected",
+    "expected": "expected",
+    "preview": "Preview"
+  }
+}

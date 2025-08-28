@@ -5,6 +5,7 @@ import axios from "axios";
 import Link from "next/link";
 import { Progress } from "./ui/progress";
 import { Loader2 } from "lucide-react";
+import { useTranslations } from 'next-intl';
 
 interface Pack {
   id: string;
@@ -17,6 +18,7 @@ export default function PacksGalleryZone() {
   const [packs, setPacks] = useState<Pack[]>([]);
   const [loading, setLoading] = useState(true);
   const { toast } = useToast();
+  const te = useTranslations('errors');
 
   const fetchPacks = async (): Promise<void> => {
     try {
@@ -26,14 +28,14 @@ export default function PacksGalleryZone() {
     } catch (err: unknown) {
       if (err instanceof Error) {
         toast({
-          title: "Error fetching packs",
+          title: te('errorFetchingPacks'),
           description: err.message,
           duration: 5000,
         });
       } else {
         toast({
-          title: "Unknown error",
-          description: "An unknown error occurred.",
+          title: te('unknownError'),
+          description: te('unknownErrorOccurred'),
           duration: 5000,
         });
       }

@@ -9,6 +9,7 @@ import { Icons } from "./icons";
 import { useRouter } from "next/navigation";
 import { modelRowWithSamples } from "@/types/utils";
 import { FaCheck, FaClock } from "react-icons/fa";
+import { useTranslations } from 'next-intl';
 
 
 type ModelsTableProps = {
@@ -16,6 +17,7 @@ type ModelsTableProps = {
 };
 
 export default function ModelsTable({ models }: ModelsTableProps) {
+  const t = useTranslations('overview');
   const router = useRouter();
   const handleRedirect = (id: number) => {
     router.push(`/overview/models/${id}`);
@@ -40,13 +42,13 @@ export default function ModelsTable({ models }: ModelsTableProps) {
                 {model.status === "processing" ? (
                   <>
                     <FaClock className="h-3 w-3" />
-                    Training
+                    {t('training')}
                     <Icons.spinner className="h-3 w-3 animate-spin" />
                   </>
                 ) : model.status === "finished" ? (
                   <>
                     <FaCheck className="h-3 w-3" />
-                    Completed
+                    {t('completed')}
                   </>
                 ) : (
                   model.status
@@ -72,7 +74,7 @@ export default function ModelsTable({ models }: ModelsTableProps) {
                   )}
                 </div>
               ) : (
-                <div className="text-muted-foreground">No sample images</div>
+                <div className="text-muted-foreground">{t('noSampleImages')}</div>
               )}
             </div>
           </div>
@@ -80,7 +82,7 @@ export default function ModelsTable({ models }: ModelsTableProps) {
           <CardContent className="p-4">
             <h3 className="font-medium text-lg truncate">{model.name}</h3>
             <p className="text-sm text-muted-foreground mt-1">
-              {model.samples.length} sample images
+              {model.samples.length} {t('sampleImages')}
             </p>
           </CardContent>
         </Card>

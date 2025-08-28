@@ -5,32 +5,33 @@ import { motion, useInView } from "motion/react"
 import { Camera, Sparkles, CheckCircle2 } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
 import { cn } from "@/lib/utils"
+import { useTranslations } from 'next-intl'
 
-const processSteps = [
+const getProcessSteps = (t: any) => [
   {
     number: 1,
-    title: "Upload Professional Photos",
-    description: "Submit 4-10 high-quality photos: front-facing, side profiles, and various expressions. Ensure good lighting and clear facial visibility.",
+    title: t('upload.title'),
+    description: t('upload.description'),
     icon: <Camera className="h-5 w-5" />,
     images: ["/example1.png", "/example2.png", "/example3.png"]
   },
   {
     number: 2,
-    title: "AI Processing",
-    description: "Our advanced AI analyzes facial features and creates a professional model. Processing typically takes 20 minutes.",
+    title: t('train.title'),
+    description: t('train.description'),
     icon: <Sparkles className="h-5 w-5" />,
     processingImage: "/blur.png"
   },
   {
     number: 3,
-    title: "Receive Professional Headshots",
-    description: "Get multiple sets of professional headshots with different styles, backgrounds, and poses, perfect for various business scenarios.",
+    title: t('generate.title'),
+    description: t('generate.description'),
     icon: <CheckCircle2 className="h-5 w-5" />,
     resultImages: ["/result1.png", "/result2.png", "/result3.png"]
   }
 ]
 
-function ProcessStep({ step, isActive, index }: { step: typeof processSteps[0], isActive: boolean, index: number }) {
+function ProcessStep({ step, isActive, index }: { step: any, isActive: boolean, index: number }) {
   const ref = useRef<HTMLDivElement>(null)
   const isInView = useInView(ref, { once: true, amount: 0.3 })
 
@@ -38,7 +39,7 @@ function ProcessStep({ step, isActive, index }: { step: typeof processSteps[0], 
     if (index === 0) {
       return (
         <div className="workflow-image-grid grid grid-cols-3 gap-2 p-4">
-          {step.images?.map((img, i) => (
+          {step.images?.map((img: any, i: number) => (
             <motion.div
               key={`upload-${i}`}
               className="upload-image-container aspect-square rounded-lg overflow-hidden bg-muted"
@@ -76,7 +77,7 @@ function ProcessStep({ step, isActive, index }: { step: typeof processSteps[0], 
 
     return (
       <div className="results-grid grid grid-cols-3 gap-2 p-4">
-        {step.resultImages?.map((img, i) => (
+        {step.resultImages?.map((img: string, i: number) => (
           <motion.div
             key={`result-${i}`}
             className="result-image-container aspect-square rounded-lg overflow-hidden bg-muted"
@@ -125,18 +126,20 @@ function ProcessStep({ step, isActive, index }: { step: typeof processSteps[0], 
 }
 
 export default function ProcessSection() {
+  const t = useTranslations('process');
   const [activeStep, setActiveStep] = useState(0)
+  const processSteps = getProcessSteps(t);
 
   return (
     <section id="how-it-works" className="workflow-section py-20 md:py-32 bg-gradient-to-b from-background to-muted/30">
       <div className="corp-container px-4 md:px-6">
         <div className="workflow-header flex flex-col items-center justify-center gap-4 text-center md:gap-8">
           <Badge variant="outline" className="workflow-badge mb-2">
-            Simple Process
+            {t('badge')}
           </Badge>
-          <h2 className="workflow-title text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">Professional Headshot Creation Process</h2>
+          <h2 className="workflow-title text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">{t('title')}</h2>
           <p className="workflow-description max-w-[700px] text-muted-foreground text-lg">
-            Our AI technology transforms your photos into professional headshots in three simple steps, delivering multiple styles perfect for your business needs.
+            {t('subtitle')}
           </p>
         </div>
         <div className="workflow-steps-container mt-16 grid gap-8 md:grid-cols-3 md:gap-12">

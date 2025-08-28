@@ -12,6 +12,7 @@ import { EnhancedWaitingForMagicLink } from "./EnhancedWaitingForMagicLink";
 import { Mail, Clock, Info, ArrowRight, Shield, CheckCircle } from "lucide-react";
 import Image from "next/image";
 import { motion } from "framer-motion";
+import { useTranslations } from 'next-intl';
 
 
 type Inputs = {
@@ -31,6 +32,7 @@ export const EnhancedLogin = ({
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isMagicLinkSent, setIsMagicLinkSent] = useState(false);
   const { toast } = useToast();
+  const t = useTranslations('login');
 
   const {
     register,
@@ -45,8 +47,8 @@ export const EnhancedLogin = ({
       setTimeout(() => {
         setIsSubmitting(false);
         toast({
-          title: "Email sent",
-          description: "Check your inbox for a magic link to sign in.",
+          title: t('emailSent'),
+          description: t('emailSentDescription'),
           duration: 5000,
         });
         setIsMagicLinkSent(true);
@@ -54,10 +56,9 @@ export const EnhancedLogin = ({
     } catch (error) {
       setIsSubmitting(false);
       toast({
-        title: "Something went wrong",
+        title: t('errorTitle'),
         variant: "destructive",
-        description:
-          "Please try again, if the problem persists, contact us at hello@tryleap.ai",
+        description: t('errorDescription'),
         duration: 5000,
       });
     }
@@ -111,23 +112,23 @@ export const EnhancedLogin = ({
           animate="visible"
           variants={fadeIn}
         >
-          <h1 className="text-3xl font-bold mb-6">Professional Headshots for Business & LinkedIn</h1>
+          <h1 className="text-3xl font-bold mb-6">{t('brandTitle')}</h1>
           <p className="text-lg mb-8 text-white/80">
-            Create stunning corporate headshots and LinkedIn profile pictures with AI. Get professional business portraits in minutes.
+            {t('brandDescription')}
           </p>
           
           <div className="space-y-6">
             <div className="flex items-center gap-3">
               <CheckCircle className="h-6 w-6 text-secondary" />
-              <span>Professional quality in minutes</span>
+              <span>{t('feature1')}</span>
             </div>
             <div className="flex items-center gap-3">
               <CheckCircle className="h-6 w-6 text-secondary" />
-              <span>Multiple styles and backgrounds</span>
+              <span>{t('feature2')}</span>
             </div>
             <div className="flex items-center gap-3">
               <CheckCircle className="h-6 w-6 text-secondary" />
-              <span>Perfect for LinkedIn and business profiles</span>
+              <span>{t('feature3')}</span>
             </div>
           </div>
         </motion.div>
@@ -143,9 +144,9 @@ export const EnhancedLogin = ({
         >
           <div className="flex flex-col gap-6 w-full">
             <div className="text-center mb-2">
-              <h2 className="text-2xl font-bold text-primary mb-2">Welcome Back</h2>
+              <h2 className="text-2xl font-bold text-primary mb-2">{t('title')}</h2>
               <p className="text-sm text-muted-foreground">
-                Sign in or create an account to get started with professional headshots
+                {t('subtitle')}
               </p>
             </div>
 
@@ -158,26 +159,26 @@ export const EnhancedLogin = ({
               <div className="flex flex-col gap-1.5">
                 <Input
                   type="email"
-                  placeholder="Your email address"
+                  placeholder={t('email')}
                   className="py-6 px-4 bg-secondary/10 border-2 border-secondary/20 focus:border-primary focus:ring-primary transition-all duration-300"
                   {...register("email", {
                     required: true,
                     validate: {
                       emailIsValid: (value: string) =>
                         /^[A-Z0-9._%-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i.test(value) ||
-                        "Please enter a valid email",
+                        t('emailInvalid'),
                       emailDoesntHavePlus: (value: string) =>
                         /^[A-Z0-9._%-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i.test(value) ||
-                        "Email addresses with a '+' are not allowed",
+                        t('emailNoPlus'),
                       emailIsntDisposable: (value: string) =>
                         !disposableDomains.includes(value.split("@")[1]) ||
-                        "Please use a permanent email address",
+                        t('emailNotDisposable'),
                     },
                   })}
                 />
                 {isSubmitted && errors.email && (
                   <span className={"text-xs text-destructive font-medium"}>
-                    {errors.email?.message || "Email is required to sign in"}
+                    {errors.email?.message || t('emailRequired')}
                   </span>
                 )}
               </div>
@@ -188,7 +189,7 @@ export const EnhancedLogin = ({
                 className="w-full bg-primary hover:bg-primary/90 text-white py-6 transition-all duration-300 group"
                 type="submit"
               >
-                Continue with Email
+                {t('continueWithEmail')}
                 <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Button>
             </form>
@@ -198,9 +199,9 @@ export const EnhancedLogin = ({
               <div className="flex items-start gap-3">
                 <Shield className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
                 <div className="flex flex-col gap-1">
-                  <h3 className="text-sm font-medium text-primary">Secure Login</h3>
+                  <h3 className="text-sm font-medium text-primary">{t('secureLoginTitle')}</h3>
                   <p className="text-xs text-muted-foreground">
-                    We use secure, passwordless authentication. You'll receive a magic link via email to sign in safely.
+                    {t('secureLoginDescription')}
                   </p>
                 </div>
               </div>
@@ -211,18 +212,18 @@ export const EnhancedLogin = ({
               <div className="flex items-start gap-3">
                 <Info className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
                 <div className="flex flex-col gap-2">
-                  <h3 className="text-sm font-medium text-primary">Email Verification Tips</h3>
+                  <h3 className="text-sm font-medium text-primary">{t('tips.title')}</h3>
                   <ul className="text-xs text-muted-foreground space-y-1.5">
                     <li className="flex items-center gap-1.5">
                       <Mail className="h-3.5 w-3.5" />
-                      Look for an email from "Supabase Auth" in your inbox
+                      {t('tips.inbox')}
                     </li>
                     <li className="flex items-center gap-1.5">
                       <Clock className="h-3.5 w-3.5" />
-                      During peak times, emails may be delayed by a few minutes
+                      {t('tips.delay')}
                     </li>
                     <li>
-                      Don't forget to check your spam/junk folder if you don't see it
+                      {t('tips.spam')}
                     </li>
                   </ul>
                 </div>

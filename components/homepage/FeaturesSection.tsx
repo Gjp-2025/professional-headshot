@@ -1,50 +1,54 @@
 import { Camera, Clock, Shield, Star, Users, Image } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
+import { useTranslations } from 'next-intl'
 
-const features = [
+const getFeatures = (t: any) => [
   {
-    title: "Professional Business Style",
-    description: "Tailored for corporate environments and LinkedIn profiles",
+    title: t('professional.title'),
+    description: t('professional.description'),
     icon: <Users className="h-6 w-6" />
   },
   {
-    title: "Studio Quality Output",
-    description: "Professional-grade photos perfect for executive profiles",
+    title: t('fast.title'),
+    description: t('fast.description'),
     icon: <Camera className="h-6 w-6" />
   },
   {
-    title: "Rapid Turnaround",
-    description: "Get your professional headshots within 20 minutes",
+    title: t('affordable.title'),
+    description: t('affordable.description'),
     icon: <Clock className="h-6 w-6" />
   },
   {
-    title: "Full Commercial Rights",
-    description: "Use your headshots for all business and marketing needs",
+    title: t('variety.title'),
+    description: t('variety.description'),
     icon: <Shield className="h-6 w-6" />
   },
   {
-    title: "Multiple Variations",
-    description: "Generate different poses and backgrounds for versatility",
+    title: t('quality.title'),
+    description: t('quality.description'),
     icon: <Image className="h-6 w-6" />
   },
   {
-    title: "AI-Powered Excellence",
-    description: "Cutting-edge AI ensures consistent professional quality",
+    title: t('aiPowered.title'),
+    description: t('aiPowered.description'),
     icon: <Star className="h-6 w-6" />
   }
 ]
 
 export default function FeaturesSection() {
+  const t = useTranslations('features');
+  const features = getFeatures(t);
+  
   return (
     <section className="py-24 md:py-32 bg-gradient-to-b from-background to-muted/30">
       <div className="corp-container px-4 md:px-6">
         <div className="text-center mb-16 feature-heading-block">
-          <Badge variant="outline" className="mb-4 feature-badge">Professional Features</Badge>
+          <Badge variant="outline" className="mb-4 feature-badge">{t('badge')}</Badge>
           <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl mb-4 business-section-title">
-            Enterprise-Grade Professional Headshots
+            {t('title')}
           </h2>
           <p className="text-xl text-muted-foreground max-w-[800px] mx-auto feature-description">
-            Everything you need to elevate your professional image with studio-quality business portraits
+            {t('subtitle')}
           </p>
         </div>
         <div className="business-feature-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">

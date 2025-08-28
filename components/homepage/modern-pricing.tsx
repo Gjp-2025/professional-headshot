@@ -5,6 +5,7 @@ import type React from "react"
 import { Check } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
+import { useTranslations } from 'next-intl'
 
 interface PricingFeature {
   icon: React.ReactNode
@@ -22,32 +23,35 @@ interface PricingTier {
   bestValue?: boolean
 }
 
+const getTiers = (t: any): PricingTier[] => [
+  {
+    title: t('starter.title'),
+    price: t('starter.price'),
+    description: t('starter.description'),
+    features: [t('starter.features')],
+    buttonText: t('starter.button'),
+  },
+  {
+    title: t('standard.title'),
+    price: t('standard.price'),
+    description: t('standard.description'),
+    features: [t('standard.features')],
+    buttonText: t('standard.button'),
+    popular: true,
+  },
+  {
+    title: t('premium.title'),
+    price: t('premium.price'),
+    description: t('premium.description'),
+    features: [t('premium.features')],
+    buttonText: t('premium.button'),
+    bestValue: true,
+  },
+]
+
 export default function ModernPricing() {
-  const tiers: PricingTier[] = [
-    {
-      title: "Business Starter",
-      price: "1 Credit",
-      description: "Perfect for professionals needing a LinkedIn profile upgrade.",
-      features: ["4 Professional Business Headshots"],
-      buttonText: "Choose Business Starter",
-    },
-    {
-      title: "Corporate Standard",
-      price: "3 Credits",
-      description: "Ideal for executives requiring multiple professional headshot options.",
-      features: ["12 Premium Business Portraits"],
-      buttonText: "Choose Corporate Standard",
-      popular: true,
-    },
-    {
-      title: "Executive Premium",
-      price: "5 Credits",
-      description: "Complete professional image solution for business leaders.",
-      features: ["20 Executive-Grade Corporate Headshots"],
-      buttonText: "Choose Executive Premium",
-      bestValue: true,
-    },
-  ]
+  const t = useTranslations('pricing');
+  const tiers = getTiers(t);
 
   return (
     <div className="business-pricing-wrapper mx-auto max-w-4xl px-4">
@@ -64,7 +68,7 @@ export default function ModernPricing() {
             >
               {tier.popular && (
                 <div className="plan-popularity-label absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-primary px-3 py-1 text-xs font-medium text-primary-foreground">
-                  Most Popular
+                  {t('popular')}
                 </div>
               )}
 
@@ -84,7 +88,7 @@ export default function ModernPricing() {
                     >
                       <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
                     </svg>
-                    Best Value
+                    {t('bestValue')}
                   </span>
                 </div>
               )}
@@ -124,12 +128,12 @@ export default function ModernPricing() {
         </div>
 
         <p className="pricing-footnote mt-4 text-center text-sm text-muted-foreground">
-          All plans include a 7-day satisfaction guarantee. Need a custom plan?{" "}
+          {t('footnote')}{" "}
           <Link 
             href="/contact" 
             className="contact-link text-primary hover:underline"
             aria-label="Contact our sales team">
-            Contact sales
+            {t('contactSales')}
           </Link>
         </p>
       </div>

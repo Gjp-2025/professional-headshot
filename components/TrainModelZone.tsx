@@ -28,13 +28,12 @@ import { useDropzone } from "react-dropzone";
 import { SubmitHandler, useForm } from "react-hook-form";
 import { FaFemale, FaImages, FaMale, FaRainbow } from "react-icons/fa";
 import * as z from "zod";
-import { fileUploadFormSchema } from "@/types/zod";
 import { upload } from "@vercel/blob/client";
 import axios from "axios";
 import { ImageInspector } from "./ImageInspector";
 import { ImageInspectionResult, aggregateCharacteristics } from "@/lib/imageInspection";
-
-type FormInput = z.infer<typeof fileUploadFormSchema>;
+import { useTranslations } from 'next-intl';
+import { createFileUploadFormSchema } from "@/types/zod";
 
 const stripeIsConfigured = process.env.NEXT_PUBLIC_STRIPE_IS_ENABLED === "true";
 
@@ -44,6 +43,12 @@ export default function TrainModelZone({ packSlug }: { packSlug: string }) {
   const [characteristics, setCharacteristics] = useState<ImageInspectionResult[]>([]);
   const { toast } = useToast();
   const router = useRouter();
+  const te = useTranslations('errors');
+  const ti = useTranslations('imageInspection');
+
+  // Create schema with translated error messages
+  const fileUploadFormSchema = createFileUploadFormSchema(te('onlyLettersAndSpaces'));
+  type FormInput = z.infer<typeof fileUploadFormSchema>;
 
   const form = useForm<FormInput>({
     resolver: zodResolver(fileUploadFormSchema),
@@ -67,7 +72,7 @@ export default function TrainModelZone({ packSlug }: { packSlug: string }) {
       // if user tries to upload more than 10 files, display a toast
       if (newFiles.length + files.length > 10) {
         toast({
-          title: "Too many images",
+          title: te('tooManyImages'),
           description:
             "You can only upload up to 10 images in total. Please try again.",
           duration: 5000,
@@ -78,7 +83,7 @@ export default function TrainModelZone({ packSlug }: { packSlug: string }) {
       // display a toast if any duplicate files were found
       if (newFiles.length !== acceptedFiles.length) {
         toast({
-          title: "Duplicate file names",
+          title: te('duplicateFileNames'),
           description:
             "Some of the files you selected were already added. They were ignored.",
           duration: 5000,
@@ -91,7 +96,7 @@ export default function TrainModelZone({ packSlug }: { packSlug: string }) {
 
       if (totalSize + newSize > 4.5 * 1024 * 1024) {
         toast({
-          title: "Images exceed size limit",
+          title: te('imagesExceedSizeLimit'),
           description:
             "The total combined size of the images cannot exceed 4.5MB.",
           duration: 5000,
@@ -102,7 +107,7 @@ export default function TrainModelZone({ packSlug }: { packSlug: string }) {
       setFiles([...files, ...newFiles]);
 
       toast({
-        title: "Images selected",
+        title: te('imagesSelected'),
         description: "The images were successfully selected.",
         duration: 5000,
       });
@@ -172,7 +177,7 @@ export default function TrainModelZone({ packSlug }: { packSlug: string }) {
       );
       toast({
         title: "Something went wrong!",
-        description: responseMessage.includes("Not enough credits")
+        description: responseMessage.includes(te('notEnoughCredits'))
           ? messageWithButton
           : responseMessage,
         duration: 5000,
@@ -181,7 +186,7 @@ export default function TrainModelZone({ packSlug }: { packSlug: string }) {
     }
 
     toast({
-      title: "Model queued for training",
+      title: te('modelQueuedForTraining'),
       description:
         "The model was queued for training. You will receive an email when the model is ready to use.",
       duration: 5000,
@@ -320,7 +325,7 @@ export default function TrainModelZone({ packSlug }: { packSlug: string }) {
                     <img
                       src={URL.createObjectURL(file)}
                       className="rounded-md w-24 h-24 object-cover"
-                      alt="Preview"
+                      alt={ti('preview')}
                     />
                     <Button
                       variant="outline"

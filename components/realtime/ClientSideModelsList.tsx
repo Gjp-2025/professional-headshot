@@ -7,6 +7,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { FaImages } from "react-icons/fa";
 import ModelsTable from "../ModelsTable";
+import { useTranslations } from 'next-intl';
 
 const packsIsEnabled = process.env.NEXT_PUBLIC_TUNE_TYPE === "packs";
 
@@ -19,6 +20,7 @@ type ClientSideModelsListProps = {
 export default function ClientSideModelsList({
   serverModels,
 }: ClientSideModelsListProps) {
+  const t = useTranslations('overview');
   const supabase = createClient<Database>(
     process.env.NEXT_PUBLIC_SUPABASE_URL as string,
     process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY as string
@@ -63,7 +65,7 @@ export default function ClientSideModelsList({
           <div className="flex justify-end mb-2">
             <Link href={packsIsEnabled ? "/overview/packs" : "/overview/models/train/raw-tune"} className="w-fit">
               <Button size={"sm"} className="bg-primary hover:bg-primary/90">
-                <FaImages className="mr-2" /> Train New Model
+                <FaImages className="mr-2" /> {t('trainNewModel')}
               </Button>
             </Link>
           </div>
@@ -74,15 +76,15 @@ export default function ClientSideModelsList({
         <div className="flex flex-col gap-6 items-center py-10">
           <FaImages size={80} className="text-primary/50" />
           <h1 className="text-2xl font-medium text-center">
-            Start training your first AI model
+            {t('startTraining')}
           </h1>
           <p className="text-muted-foreground text-center max-w-md">
-            Upload your photos, train a personalized AI model, and create AI headshots unique to you
+            {t('uploadPhotosDescription')}
           </p>
           <div className="mt-2">
             <Link href={packsIsEnabled ? "/overview/packs" : "/overview/models/train/raw-tune"}>
               <Button size={"lg"} className="bg-primary hover:bg-primary/90">
-                <FaImages className="mr-2" /> Train Model
+                <FaImages className="mr-2" /> {t('trainModel')}
               </Button>
             </Link>
           </div>

@@ -18,18 +18,21 @@ import {
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { toast } from "@/components/ui/use-toast"
-
-// Validation schema for feedback data
-const feedbackSchema = z.object({
-  name: z.string().optional(),
-  email: z.string().email("Please enter a valid email address").optional().or(z.literal("")),
-  message: z.string().min(1, "Message cannot be empty"),
-})
-
-type FeedbackFormValues = z.infer<typeof feedbackSchema>
+import { useTranslations } from 'next-intl'
 
 export default function FeedbackForm() {
+  const t = useTranslations('feedback');
+  const te = useTranslations('errors');
   const [isSubmitting, setIsSubmitting] = useState(false)
+
+  // Validation schema using translations
+  const feedbackSchema = z.object({
+    name: z.string().optional(),
+    email: z.string().email(te('pleaseEnterValidEmail')).optional().or(z.literal("")),
+    message: z.string().min(1, te('messageCannotBeEmpty')),
+  })
+
+  type FeedbackFormValues = z.infer<typeof feedbackSchema>
 
   const form = useForm<FeedbackFormValues>({
     resolver: zodResolver(feedbackSchema),
@@ -45,15 +48,15 @@ export default function FeedbackForm() {
     try {
       await axios.post("/api/feedback", data)
       toast({
-        title: "Submission successful!",
-        description: "Thank you for your feedback, we will process it as soon as possible.",
+        title: t('successTitle'),
+        description: t('successDescription'),
       })
       form.reset()
     } catch (error) {
       console.error("Error submitting feedback:", error)
       toast({
-        title: "Submission failed",
-        description: "An error occurred while submitting feedback. Please try again later.",
+        title: t('errorTitle'),
+        description: t('errorDescription'),
         variant: "destructive",
       })
     } finally {
@@ -64,9 +67,9 @@ export default function FeedbackForm() {
   return (
     <div className="mx-auto max-w-md space-y-6 p-6 rounded-lg border bg-background shadow-sm">
       <div className="space-y-2 text-center">
-        <h2 className="text-2xl font-bold">Feedback</h2>
+        <h2 className="text-2xl font-bold">{t('title')}</h2>
         <p className="text-muted-foreground">
-          We highly value your opinion. Please feel free to provide your feedback.
+          {t('formDescription')}
         </p>
       </div>
       <Form {...form}>
@@ -76,9 +79,9 @@ export default function FeedbackForm() {
             name="name"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Name (Optional)</FormLabel>
+                <FormLabel>{t('nameLabel')}</FormLabel>
                 <FormControl>
-                  <Input placeholder="Your name" {...field} />
+                  <Input placeholder={t('namePlaceholder')} {...field} />
                 </FormControl>
                 <FormMessage />
               </FormItem>
@@ -89,9 +92,9 @@ export default function FeedbackForm() {
             name="email"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Email (Optional)</FormLabel>
+                <FormLabel>{t('emailFormLabel')}</FormLabel>
                 <FormControl>
-                  <Input placeholder="Your email" {...field} />
+                  <Input placeholder={t('emailPlaceholder')} {...field} />
                 </FormControl>
                 <FormMessage />
               </FormItem>
@@ -102,10 +105,10 @@ export default function FeedbackForm() {
             name="message"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Message</FormLabel>
+                <FormLabel>{t('message')}</FormLabel>
                 <FormControl>
                   <Textarea
-                    placeholder="Please share your thoughts, suggestions, or questions..."
+                    placeholder={t('messagePlaceholder')}
                     className="min-h-[120px]"
                     {...field}
                   />
@@ -115,7 +118,7 @@ export default function FeedbackForm() {
             )}
           />
           <Button type="submit" className="w-full" disabled={isSubmitting}>
-            {isSubmitting ? "Submitting..." : "Submit Feedback"}
+            {isSubmitting ? t('submitting') : t('send')}
           </Button>
         </form>
       </Form>

@@ -1,0 +1,304 @@
+{
+  "common": {
+    "loading": "加载中...",
+    "submit": "提交",
+    "cancel": "取消",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "close": "关闭",
+    "continue": "继续",
+    "back": "返回",
+    "next": "下一步",
+    "previous": "上一步",
+    "search": "搜索",
+    "filter": "筛选",
+    "sort": "排序",
+    "refresh": "刷新",
+    "upload": "上传",
+    "download": "下载",
+    "share": "分享",
+    "copy": "复制",
+    "paste": "粘贴",
+    "cut": "剪切",
+    "undo": "撤销",
+    "redo": "重做",
+    "yes": "是",
+    "no": "否",
+    "ok": "确定",
+    "error": "错误",
+    "success": "成功",
+    "warning": "警告",
+    "info": "信息",
+    "credits": "积分",
+    "switchLanguage": "切换语言",
+    "inspectingImage": "检查图片...",
+    "imageLooksGood": "✓ 图片看起来不错"
+  },
+  "nav": {
+    "home": "首页",
+    "login": "登录",
+    "getCredits": "获取积分",
+    "feedback": "意见反馈",
+    "packs": "风格包",
+    "logout": "退出登录",
+    "createHeadshots": "创建头像"
+  },
+  "hero": {
+    "badge": "专业头像生成器",
+    "title": "专业商务头像用于<highlight>商务和领英</highlight>",
+    "description": "使用AI创建令人惊艳的企业头像和LinkedIn个人资料照片。在几分钟内获得专业的商务肖像，提升您的专业形象。",
+    "cta": "创建您的专业头像"
+  },
+  "features": {
+    "badge": "专业特性",
+    "title": "企业级专业头像",
+    "subtitle": "提升您专业形象所需的一切，工作室品质的商务肖像",
+    "professional": {
+      "title": "专业商务风格",
+      "description": "专为企业环境和LinkedIn档案量身定制"
+    },
+    "fast": {
+      "title": "工作室品质输出",
+      "description": "专业级照片，完美适用于高管档案"
+    },
+    "affordable": {
+      "title": "快速交付",
+      "description": "在20分钟内获得您的专业头像"
+    },
+    "variety": {
+      "title": "完整商业权利",
+      "description": "将您的头像用于所有商业和营销需求"
+    },
+    "quality": {
+      "title": "多种变化",
+      "description": "生成不同的姿势和背景，提供更多选择"
+    },
+    "aiPowered": {
+      "title": "AI驱动的卓越",
+      "description": "尖端的AI确保一致的专业品质"
+    }
+  },
+  "process": {
+    "badge": "简单流程",
+    "title": "专业头像创建流程",
+    "subtitle": "我们的AI技术将您的照片转化为专业头像，只需三个简单步骤，提供多种完美适合您商务需求的风格。",
+    "upload": {
+      "title": "上传专业照片",
+      "description": "提交4-10张高质量照片：正面、侧面和各种表情。确保光线良好和面部清晰可见。"
+    },
+    "train": {
+      "title": "AI处理",
+      "description": "我们的先进AI分析面部特征并创建专业模型。处理通常需要20分钟。"
+    },
+    "generate": {
+      "title": "接收专业头像",
+      "description": "获得多套不同风格、背景和姿势的专业头像，完美适合各种商务场景。"
+    }
+  },
+  "pricing": {
+    "badge": "专业定价",
+    "title": "优质商务头像<highlight>实惠价格</highlight>",
+    "description": "专业企业摄影师的商务头像拍摄费用为300-600美元。我们的AI以传统成本的一小部分提供工作室品质的专业头像，适用于LinkedIn和企业使用。",
+    "credit": "积分",
+    "credits": "积分",
+    "oneTime": "一次性购买",
+    "popular": "最受欢迎",
+    "bestValue": "最超值",
+    "getStarted": "开始使用",
+    "perCredit": "每积分",
+    "starter": {
+      "title": "商务入门",
+      "price": "1积分",
+      "description": "适合需要升级LinkedIn档案的专业人士。",
+      "features": "4张专业商务头像",
+      "button": "选择商务入门"
+    },
+    "standard": {
+      "title": "企业标准",
+      "price": "3积分",
+      "description": "适合需要多种专业头像选择的高管。",
+      "features": "12张高端商务肖像",
+      "button": "选择企业标准"
+    },
+    "premium": {
+      "title": "高管高端",
+      "price": "5积分",
+      "description": "为商业领导者提供完整的专业形象解决方案。",
+      "features": "20张高管级企业头像",
+      "button": "选择高管高端"
+    },
+    "footnote": "所有计划都包含7天满意保证。需要定制计划？",
+    "contactSales": "联系销售",
+    "features": {
+      "highRes": "高分辨率图像",
+      "commercial": "商业使用权",
+      "styles": "多种专业风格",
+      "backgrounds": "各种背景",
+      "retouching": "AI智能修图",
+      "fastDelivery": "快速交付"
+    }
+  },
+  "testimonials": {
+    "title": "客户评价",
+    "subtitle": "加入数千名信任我们AI头像服务的专业人士"
+  },
+  "faq": {
+    "badge": "专业支持",
+    "title": "常见问题",
+    "subtitle": "找到关于我们专业头像服务和AI技术的常见问题答案。"
+  },
+  "cta": {
+    "title": "准备获得专业头像了吗？",
+    "subtitle": "加入数千名已升级LinkedIn和商务档案的专业人士",
+    "button": "立即开始创建"
+  },
+  "login": {
+    "title": "欢迎",
+    "subtitle": "登录或创建账户开始使用。",
+    "email": "您的邮箱地址",
+    "continueWithEmail": "使用邮箱继续",
+    "emailSent": "邮件已发送",
+    "emailSentDescription": "请检查您的收件箱，查找登录魔法链接。",
+    "errorTitle": "出现错误",
+    "errorDescription": "请重试，如果问题持续存在，请联系我们：hello@tryleap.ai",
+    "emailRequired": "登录需要邮箱地址",
+    "emailInvalid": "请输入有效的邮箱地址",
+    "emailNoPlus": "不允许使用带'+'的邮箱地址",
+    "emailNotDisposable": "请使用永久邮箱地址",
+    "brandTitle": "专业商务头像用于商务和领英",
+    "brandDescription": "使用AI创建令人惊艳的企业头像和LinkedIn个人资料照片。在几分钟内获得专业的商务肖像。",
+    "feature1": "几分钟内获得专业品质",
+    "feature2": "多种风格和背景",
+    "feature3": "完美适用于LinkedIn和商务档案",
+    "secureLoginTitle": "安全登录",
+    "secureLoginDescription": "我们使用安全的无密码身份验证。您将通过邮件收到一个安全登录的魔法链接。",
+    "tips": {
+      "title": "邮箱验证提示",
+      "inbox": "在收件箱中查找来自\"Supabase Auth\"的邮件",
+      "delay": "在高峰时段，邮件可能会延迟几分钟",
+      "spam": "如果没有看到邮件，别忘了检查垃圾邮件文件夹"
+    }
+  },
+  "waitingForMagicLink": {
+    "title": "检查您的邮箱",
+    "description": "我们已向您发送了一个登录魔法链接。",
+    "noEmail": "没有收到邮件？",
+    "resend": "重新发送",
+    "backToLogin": "返回登录"
+  },
+  "loginFailed": {
+    "title": "登录失败",
+    "description": "您的登录出现了问题。请重试。",
+    "tryAgain": "重试"
+  },
+  "overview": {
+    "title": "您的专业头像",
+    "subtitle": "管理您的AI生成的专业头像和模型",
+    "noModels": "未找到模型。开始创建您的第一个头像模型。",
+    "createModel": "创建新模型",
+    "generating": "生成中...",
+    "completed": "已完成",
+    "failed": "失败",
+    "processing": "处理中",
+    "userNotFound": "用户未找到",
+    "welcomeBack": "欢迎回来",
+    "manageResources": "管理您的AI模型和资源",
+    "addCredits": "添加积分",
+    "totalModels": "总模型数",
+    "completedModels": "已完成模型",
+    "availableCredits": "可用积分",
+    "getMoreCredits": "获取更多积分",
+    "yourModels": "您的模型",
+    "manageModels": "管理和使用您训练的AI模型",
+    "trainNewModel": "训练新模型",
+    "startTraining": "开始训练您的第一个AI模型",
+    "uploadPhotosDescription": "上传您的照片，训练个性化AI模型，创建独特的AI头像",
+    "trainModel": "训练模型",
+    "training": "训练中",
+    "noSampleImages": "无样本图像",
+    "sampleImages": "样本图像"
+  },
+  "trainModel": {
+    "title": "训练您的头像模型",
+    "subtitle": "上传照片创建您的个性化AI模型",
+    "uploadInstructions": "上传4-10张清晰的个人照片",
+    "selectPack": "选择风格包",
+    "startTraining": "开始训练",
+    "uploading": "上传中...",
+    "training": "训练进行中..."
+  },
+  "feedback": {
+    "title": "意见反馈",
+    "subtitle": "帮助我们改善服务",
+    "description": "我们非常重视您的反馈，因为它帮助我们持续改进和提升我们的服务。",
+    "metaDescription": "我们重视您的意见。与我们分享您的反馈、建议或问题。",
+    "otherMethods": "其他联系方式",
+    "urgentContact": "如果您有紧急问题或需要直接联系，您可以通过以下方式联系我们：",
+    "emailLabel": "邮箱",
+    "formDescription": "我们非常重视您的意见。请随时提供您的反馈。",
+    "nameLabel": "姓名（可选）",
+    "namePlaceholder": "您的姓名",
+    "emailFormLabel": "邮箱（可选）",
+    "emailPlaceholder": "您的邮箱",
+    "message": "留言",
+    "messagePlaceholder": "请分享您的想法、建议或问题...",
+    "send": "提交反馈",
+    "submitting": "提交中...",
+    "successTitle": "提交成功！",
+    "successDescription": "感谢您的反馈，我们将尽快处理。",
+    "errorTitle": "提交失败",
+    "errorDescription": "提交反馈时发生错误。请稍后重试。",
+    "thankYou": "感谢您的反馈！",
+    "error": "发送反馈失败。请重试。"
+  },
+  "credits": {
+    "title": "获取积分",
+    "subtitle": "购买积分来生成专业头像",
+    "balance": "积分余额",
+    "purchase": "购买积分",
+    "creditUsage": "每次头像生成使用1个积分"
+  },
+  "footer": {
+    "description": "专业的AI驱动头像，适用于商务和LinkedIn个人资料。",
+    "company": "公司",
+    "product": "产品",
+    "support": "支持",
+    "legal": "法律",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "contact": "联系我们",
+    "about": "关于我们"
+  },
+  "metadata": {
+    "title": "专业AI头像 | 商务和LinkedIn照片",
+    "description": "使用AI创建令人惊艳的专业头像。完美适用于LinkedIn个人资料、名片和企业网站。几分钟内获得工作室品质的效果。"
+  },
+  "errors": {
+    "pleaseEnterValidEmail": "请输入有效的邮箱地址",
+    "messageCannotBeEmpty": "消息不能为空",
+    "onlyLettersAndSpaces": "只允许字母和空格",
+    "errorFetchingPacks": "获取风格包时出错",
+    "unknownError": "未知错误",
+    "unknownErrorOccurred": "发生未知错误。",
+    "tooManyImages": "图片太多",
+    "duplicateFileNames": "文件名重复",
+    "imagesExceedSizeLimit": "图片超过大小限制",
+    "imagesSelected": "图片已选择",
+    "notEnoughCredits": "积分不足",
+    "modelQueuedForTraining": "模型已加入训练队列",
+    "failedToInspectImage": "图片检查失败"
+  },
+  "imageInspection": {
+    "selfie": "自拍",
+    "imageIsBlurry": "图片模糊",
+    "multiplePeople": "多人",
+    "imageNotCloseUp": "图片不是特写",
+    "wearingSunglasses": "戴太阳镜",
+    "wearingHat": "戴帽子",
+    "funnyFace": "搞怪表情",
+    "detected": "检测到",
+    "expected": "期望",
+    "preview": "预览"
+  }
+}

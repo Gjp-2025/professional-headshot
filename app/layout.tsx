@@ -1,13 +1,6 @@
-import Footer from "@/components/Footer";
-import Navbar from "@/components/Navbar";
-import { Toaster } from "@/components/ui/toaster";
 import "./globals.css";
-import { Suspense } from "react";
-import AnnouncementBar from "@/components/homepage/announcement-bar"
-import { Analytics } from "@vercel/analytics/react";
-import { ThemeProvider } from "@/components/homepage/theme-provider"
 import { validateConfig } from "@/lib/config";
-import Script from "next/script";
+import { headers } from 'next/headers';
 
 // Validate configuration at app initialization
 validateConfig();
@@ -65,136 +58,18 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  // Extract locale from pathname to set correct lang attribute
+  const headersList = headers();
+  const pathname = headersList.get('x-pathname') || '';
+  
+  // Extract locale from pathname (e.g., /zh-cn/page -> zh-cn)
+  const localeMatch = pathname.match(/^\/([a-z]{2}-[a-z]{2}|[a-z]{2})(?:\/|$)/);
+  const locale = localeMatch ? localeMatch[1] : 'en';
+
   return (
-    <html lang="en" suppressHydrationWarning>
-      <head>
-        <link rel="icon" href="/favicon.ico" sizes="any" />
-        <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16" />
-        <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32" />
-        <meta httpEquiv="Cache-Control" content="max-age=0, must-revalidate" />
-        
-        {/* Schema.org JSON-LD structured data */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "WebApplication",
-              "name": "Professional Headshot AI",
-              "description": "AI-powered generator for professional headshots, business portraits, and LinkedIn profile photos",
-              "url": "https://www.professionalheadshot.online",
-              "applicationCategory": "BusinessApplication",
-              "offers": {
-                "@type": "AggregateOffer",
-                "offers": [
-                  {
-                    "@type": "Offer",
-                    "name": "Business Starter",
-                    "description": "Perfect for professionals needing a LinkedIn profile upgrade.",
-                    "price": "1",
-                    "priceCurrency": "Credit",
-                    "availability": "https://schema.org/InStock"
-                  },
-                  {
-                    "@type": "Offer",
-                    "name": "Corporate Standard",
-                    "description": "Ideal for executives requiring multiple professional headshot options.",
-                    "price": "3",
-                    "priceCurrency": "Credit",
-                    "availability": "https://schema.org/InStock"
-                  },
-                  {
-                    "@type": "Offer",
-                    "name": "Executive Premium",
-                    "description": "Complete professional image solution for business leaders.",
-                    "price": "5",
-                    "priceCurrency": "Credit",
-                    "availability": "https://schema.org/InStock"
-                  }
-                ]
-              },
-              "potentialAction": {
-                "@type": "UseAction",
-                "result": {
-                  "@type": "PhotographAction",
-                  "object": "Professional Headshot"
-                }
-              }
-            })
-          }}
-        />
-        
-        {/* Business Organization Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Organization",
-              "name": "Professional Headshot AI",
-              "url": "https://www.professionalheadshot.online",
-              "logo": "https://www.professionalheadshot.online/logo.png",
-              "description": "We provide AI-powered professional headshot generation for LinkedIn, corporate use, and business profiles.",
-              "sameAs": [
-                "https://www.linkedin.com/company/professionalheadshot",
-                "https://twitter.com/professionalheadshot"
-              ]
-            })
-          }}
-        />
-        
-        {/* Service Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Service",
-              "serviceType": "Professional Headshot Generation",
-              "provider": {
-                "@type": "Organization",
-                "name": "Professional Headshot AI"
-              },
-              "description": "AI-powered generation of professional business headshots and LinkedIn profile photos",
-              "offers": {
-                "@type": "Offer",
-                "price": "1",
-                "priceCurrency": "Credit"
-              }
-            })
-          }}
-        />
-      </head>
-      <body className="min-h-screen flex flex-col bg-background">
-        {/* Google tag (gtag.js) */}
-        <Script async src="https://www.googletagmanager.com/gtag/js?id=G-N909S1YLR3" strategy="afterInteractive" />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-N909S1YLR3');
-          `}
-        </Script>
-        <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
-          <AnnouncementBar />
-          {/* Remove the section wrapper as it's interfering with sticky positioning */}
-          <Suspense
-            fallback={
-              <div className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-                <div className="container h-16" />
-              </div>
-            }
-          >
-            <Navbar />
-          </Suspense>
-          <main className="flex-1">
-            {children}
-          </main>
-          <Footer />
-          <Toaster />
-          <Analytics />
-        </ThemeProvider>
+    <html lang={locale} suppressHydrationWarning>
+      <body>
+        {children}
       </body>
     </html>
   );

@@ -1,0 +1,294 @@
+{
+  "common": {
+    "loading": "読み込み中...",
+    "submit": "送信",
+    "cancel": "キャンセル",
+    "save": "保存",
+    "delete": "削除",
+    "edit": "編集",
+    "close": "閉じる",
+    "continue": "続行",
+    "back": "戻る",
+    "next": "次へ",
+    "previous": "前へ",
+    "search": "検索",
+    "filter": "フィルター",
+    "sort": "並び替え",
+    "refresh": "更新",
+    "upload": "アップロード",
+    "download": "ダウンロード",
+    "share": "共有",
+    "copy": "コピー",
+    "paste": "貼り付け",
+    "cut": "切り取り",
+    "undo": "元に戻す",
+    "redo": "やり直し",
+    "yes": "はい",
+    "no": "いいえ",
+    "ok": "OK",
+    "error": "エラー",
+    "success": "成功",
+    "warning": "警告",
+    "info": "情報",
+    "credits": "クレジット",
+    "switchLanguage": "言語を切り替え",
+    "inspectingImage": "画像を検査中...",
+    "imageLooksGood": "✓ 画像は良好です"
+  },
+  "nav": {
+    "home": "ホーム",
+    "login": "ログイン",
+    "getCredits": "クレジット取得",
+    "feedback": "フィードバック",
+    "packs": "パック",
+    "logout": "ログアウト",
+    "createHeadshots": "ヘッドショット作成"
+  },
+  "hero": {
+    "badge": "プレミアムプロフェッショナルヘッドショットジェネレーター",
+    "title": "<highlight>ビジネス＆LinkedIn</highlight>用プロフェッショナルヘッドショット",
+    "description": "AIで素晴らしい企業ヘッドショットとLinkedInプロフィール写真を作成しましょう。数分でプロフェッショナルなビジネスポートレートを取得し、あなたのプロフェッショナルブランドを向上させます。",
+    "cta": "プロフェッショナルヘッドショットを作成"
+  },
+  "features": {
+    "title": "プロフェッショナルヘッドショットサービスを選ぶ理由",
+    "subtitle": "高度なAI技術がプロフェッショナル写真の基準を満たします",
+    "professional": {
+      "title": "スタジオ品質の結果",
+      "description": "企業環境とLinkedInプロフィールにカスタマイズ"
+    },
+    "fast": {
+      "title": "時間ではなく分単位",
+      "description": "従来の写真撮影が必要とする数週間ではなく、数分でプロフェッショナルヘッドショットを取得できます。"
+    },
+    "affordable": {
+      "title": "コストのわずかな割合",
+      "description": "従来の写真撮影セッション費用の10%でプロフェッショナルヘッドショットを。"
+    },
+    "variety": {
+      "title": "複数のスタイル",
+      "description": "異なるビジネスコンテキスト用の様々なプロフェッショナルルックと背景を生成します。"
+    }
+  },
+  "process": {
+    "title": "仕組み",
+    "subtitle": "プロフェッショナルヘッドショットを取得するシンプルな3ステッププロセス",
+    "upload": {
+      "title": "写真をアップロード",
+      "description": "異なる角度から4-10枚の鮮明な自分の写真をアップロード"
+    },
+    "train": {
+      "title": "AIトレーニング",
+      "description": "当社のAIがあなたの独特な特徴と顔の特性を学習します"
+    },
+    "generate": {
+      "title": "結果を取得",
+      "description": "複数のスタイルでプロフェッショナルヘッドショットをダウンロード"
+    }
+  },
+  "pricing": {
+    "badge": "プロフェッショナル料金",
+    "title": "<highlight>手頃な料金</highlight>でプレミアムビジネスヘッドショット",
+    "description": "プロフェッショナル企業フォトグラファーはビジネスヘッドショットセッションに300-600ドルを請求します。当社のAIは、従来のコストのわずかな割合でLinkedInと企業使用向けのスタジオ品質プロフェッショナルヘッドショットを提供します。",
+    "credit": "クレジット",
+    "credits": "クレジット",
+    "oneTime": "一回購入",
+    "popular": "最も人気",
+    "bestValue": "最高の価値",
+    "getStarted": "開始する",
+    "perCredit": "クレジットあたり",
+    "starter": {
+      "title": "ビジネススターター",
+      "price": "1クレジット",
+      "description": "LinkedInプロフィールのアップグレードが必要な専門家に最適。",
+      "features": "4枚のプロフェッショナルビジネスヘッドショット",
+      "button": "ビジネススターターを選択"
+    },
+    "standard": {
+      "title": "コーポレートスタンダード",
+      "price": "3クレジット",
+      "description": "複数のプロフェッショナルヘッドショットオプションが必要な役員に最適。",
+      "features": "12枚のプレミアムビジネスポートレート",
+      "button": "コーポレートスタンダードを選択"
+    },
+    "premium": {
+      "title": "エグゼクティブプレミアム",
+      "price": "5クレジット",
+      "description": "ビジネスリーダー向けの完全なプロフェッショナルイメージソリューション。",
+      "features": "20枚のエグゼクティブグレードコーポレートヘッドショット",
+      "button": "エグゼクティブプレミアムを選択"
+    },
+    "footnote": "すべてのプランには7日間の満足保証が含まれています。カスタムプランが必要ですか？",
+    "contactSales": "営業に連絡",
+    "features": {
+      "highRes": "高解像度画像",
+      "commercial": "商用利用権",
+      "styles": "複数のプロフェッショナルスタイル",
+      "backgrounds": "様々な背景",
+      "retouching": "AI駆動レタッチ",
+      "fastDelivery": "高速配信"
+    }
+  },
+  "testimonials": {
+    "title": "お客様の声",
+    "subtitle": "当社のAIヘッドショットサービスを信頼する何千人ものプロフェッショナルに参加しましょう"
+  },
+  "faq": {
+    "badge": "プロフェッショナルサポート",
+    "title": "よくある質問",
+    "subtitle": "当社のプロフェッショナルヘッドショットサービスとAI技術に関する一般的な質問への回答をご覧ください。"
+  },
+  "cta": {
+    "title": "プロフェッショナルヘッドショットを取得する準備はできましたか？",
+    "subtitle": "LinkedInとビジネスプロフィールをアップグレードした何千人ものプロフェッショナルに参加しましょう",
+    "button": "今すぐ作成開始"
+  },
+  "login": {
+    "title": "ようこそ",
+    "subtitle": "サインインまたはアカウントを作成して開始しましょう。",
+    "email": "メールアドレス",
+    "continueWithEmail": "メールで続行",
+    "emailSent": "メール送信済み",
+    "emailSentDescription": "サインイン用のマジックリンクをメールボックスで確認してください。",
+    "errorTitle": "問題が発生しました",
+    "errorDescription": "もう一度お試しください。問題が続く場合は、hello@tryleap.aiまでお問い合わせください",
+    "emailRequired": "サインインにはメールが必要です",
+    "emailInvalid": "有効なメールを入力してください",
+    "emailNoPlus": "'+'を含むメールアドレスは使用できません",
+    "emailNotDisposable": "永続的なメールアドレスを使用してください",
+    "brandTitle": "ビジネス・LinkedIn用プロフェッショナルヘッドショット",
+    "brandDescription": "AIで素晴らしい企業ヘッドショットとLinkedInプロフィール写真を作成。数分でプロフェッショナルなビジネスポートレートを取得できます。",
+    "feature1": "数分でプロフェッショナル品質",
+    "feature2": "複数のスタイルと背景",
+    "feature3": "LinkedInとビジネスプロフィールに最適",
+    "secureLoginTitle": "セキュアログイン",
+    "secureLoginDescription": "安全なパスワードレス認証を使用しています。メールで安全にサインインするためのマジックリンクをお送りします。",
+    "tips": {
+      "title": "メール認証のヒント",
+      "inbox": "受信箱で\"Supabase Auth\"からのメールを探してください",
+      "delay": "ピーク時には、メールが数分遅れる場合があります",
+      "spam": "メールが見つからない場合は、スパム/迷惑メールフォルダーを確認することを忘れないでください"
+    }
+  },
+  "waitingForMagicLink": {
+    "title": "メールを確認してください",
+    "description": "サインイン用のマジックリンクをお送りしました。",
+    "noEmail": "メールを受信していませんか？",
+    "resend": "再送信",
+    "backToLogin": "ログインに戻る"
+  },
+  "loginFailed": {
+    "title": "ログイン失敗",
+    "description": "ログインに問題がありました。もう一度お試しください。",
+    "tryAgain": "再試行"
+  },
+  "overview": {
+    "title": "あなたのプロフェッショナルヘッドショット",
+    "subtitle": "AI生成プロフェッショナルヘッドショットとモデルを管理",
+    "noModels": "モデルが見つかりません。最初のヘッドショットモデルを作成して開始しましょう。",
+    "createModel": "新しいモデルを作成",
+    "generating": "生成中...",
+    "completed": "完了",
+    "failed": "失敗",
+    "processing": "処理中",
+    "userNotFound": "ユーザーが見つかりません",
+    "welcomeBack": "おかえりなさい",
+    "manageResources": "AIモデルとリソースを管理",
+    "addCredits": "クレジット追加",
+    "totalModels": "総モデル数",
+    "completedModels": "完了モデル",
+    "availableCredits": "利用可能クレジット",
+    "getMoreCredits": "クレジットを取得",
+    "yourModels": "あなたのモデル",
+    "manageModels": "トレーニング済みAIモデルを管理・使用",
+    "trainNewModel": "新しいモデルをトレーニング",
+    "startTraining": "最初のAIモデルのトレーニングを開始",
+    "uploadPhotosDescription": "写真をアップロードし、パーソナライズされたAIモデルをトレーニングして、あなただけのAIヘッドショットを作成",
+    "trainModel": "モデルをトレーニング",
+    "training": "トレーニング中",
+    "noSampleImages": "サンプル画像なし",
+    "sampleImages": "サンプル画像"
+  },
+  "trainModel": {
+    "title": "ヘッドショットモデルを訓練",
+    "subtitle": "写真をアップロードしてパーソナライズされたAIモデルを作成",
+    "uploadInstructions": "4-10枚の鮮明な自分の写真をアップロード",
+    "selectPack": "スタイルパックを選択",
+    "startTraining": "トレーニング開始",
+    "uploading": "アップロード中...",
+    "training": "トレーニング進行中..."
+  },
+  "feedback": {
+    "title": "フィードバック",
+    "subtitle": "サービス改善にご協力ください",
+    "description": "お客様のフィードバックは、サービスの継続的な改善と向上に役立つため、非常に重要です。",
+    "metaDescription": "ご意見をお聞かせください。フィードバック、提案、質問をお送りください。",
+    "otherMethods": "その他の連絡方法",
+    "urgentContact": "緊急の問題や直接の連絡が必要な場合は、以下の方法でお問い合わせください：",
+    "emailLabel": "メール",
+    "formDescription": "お客様のご意見を非常に重視しております。お気軽にフィードバックをお聞かせください。",
+    "nameLabel": "お名前（任意）",
+    "namePlaceholder": "お名前",
+    "emailFormLabel": "メール（任意）",
+    "emailPlaceholder": "メールアドレス",
+    "message": "メッセージ",
+    "messagePlaceholder": "ご意見、提案、質問をお聞かせください...",
+    "send": "フィードバック送信",
+    "submitting": "送信中...",
+    "successTitle": "送信成功！",
+    "successDescription": "フィードバックありがとうございます。可能な限り迅速に処理いたします。",
+    "errorTitle": "送信失敗",
+    "errorDescription": "フィードバック送信中にエラーが発生しました。しばらくしてから再度お試しください。",
+    "thankYou": "フィードバックありがとうございます！",
+    "error": "フィードバック送信に失敗しました。もう一度お試しください。"
+  },
+  "credits": {
+    "title": "クレジット取得",
+    "subtitle": "プロフェッショナルヘッドショット生成用クレジットを購入",
+    "balance": "クレジット残高",
+    "purchase": "クレジット購入",
+    "creditUsage": "各ヘッドショット生成に1クレジット使用"
+  },
+  "footer": {
+    "description": "ビジネスとLinkedInプロフィール用のプロフェッショナルAI駆動ヘッドショット。",
+    "company": "会社",
+    "product": "製品",
+    "support": "サポート",
+    "legal": "法的事項",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "contact": "お問い合わせ",
+    "about": "会社概要"
+  },
+  "metadata": {
+    "title": "プロフェッショナルAIヘッドショット | ビジネス＆LinkedIn写真",
+    "description": "AIで素晴らしいプロフェッショナルヘッドショットを作成。LinkedInプロフィール、名刺、企業ウェブサイトに最適。数分でスタジオ品質の結果を。"
+  },
+  "errors": {
+    "pleaseEnterValidEmail": "有効なメールアドレスを入力してください",
+    "messageCannotBeEmpty": "メッセージは空にできません",
+    "onlyLettersAndSpaces": "文字とスペースのみ使用可能です",
+    "errorFetchingPacks": "パックの取得エラー",
+    "unknownError": "不明なエラー",
+    "unknownErrorOccurred": "不明なエラーが発生しました。",
+    "tooManyImages": "画像が多すぎます",
+    "duplicateFileNames": "重複するファイル名",
+    "imagesExceedSizeLimit": "画像がサイズ制限を超過",
+    "imagesSelected": "画像が選択されました",
+    "notEnoughCredits": "クレジット不足",
+    "modelQueuedForTraining": "モデルがトレーニングキューに追加されました",
+    "failedToInspectImage": "画像の検査に失敗しました"
+  },
+  "imageInspection": {
+    "selfie": "自撮り",
+    "imageIsBlurry": "画像がぼやけています",
+    "multiplePeople": "複数人",
+    "imageNotCloseUp": "画像がクローズアップではありません",
+    "wearingSunglasses": "サングラスを着用",
+    "wearingHat": "帽子を着用",
+    "funnyFace": "変顔",
+    "detected": "検出",
+    "expected": "期待",
+    "preview": "プレビュー"
+  }
+}

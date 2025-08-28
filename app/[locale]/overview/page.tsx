@@ -7,10 +7,13 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import ClientSideModelsList from "@/components/realtime/ClientSideModelsList";
 import ClientSideCredits from "@/components/realtime/ClientSideCredits";
 import { FaChartLine, FaCoins, FaImages } from "react-icons/fa";
+import { useTranslations } from 'next-intl';
+import { getTranslations } from 'next-intl/server';
 
 export const dynamic = "force-dynamic";
 
 export default async function Overview() {
+  const t = await getTranslations('overview');
   const supabase = createServerComponentClient<Database>({ cookies });
 
   const {
@@ -18,7 +21,7 @@ export default async function Overview() {
   } = await supabase.auth.getUser();
 
   if (!user) {
-    return <div>User not found</div>;
+    return <div>{t('userNotFound')}</div>;
   }
 
   // 获取用户模型数据
@@ -43,8 +46,8 @@ export default async function Overview() {
       {/* Top Welcome Area */}
       <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
         <div>
-          <h1 className="text-3xl font-bold">Welcome Back</h1>
-          <p className="text-muted-foreground">Manage your AI models and resources</p>
+          <h1 className="text-3xl font-bold">{t('welcomeBack')}</h1>
+          <p className="text-muted-foreground">{t('manageResources')}</p>
         </div>
         <div className="flex items-center gap-4">
           <Card className="bg-primary/5 border-primary/20">
@@ -54,7 +57,7 @@ export default async function Overview() {
             </CardContent>
           </Card>
           <Link href="/get-credits">
-            <Button size="sm">Add Credits</Button>
+            <Button size="sm">{t('addCredits')}</Button>
           </Link>
         </div>
       </div>
@@ -65,7 +68,7 @@ export default async function Overview() {
           <CardHeader className="pb-2">
             <CardTitle className="text-lg flex items-center gap-2">
               <FaImages className="text-primary" />
-              <span>Total Models</span>
+              <span>{t('totalModels')}</span>
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -77,7 +80,7 @@ export default async function Overview() {
           <CardHeader className="pb-2">
             <CardTitle className="text-lg flex items-center gap-2">
               <FaChartLine className="text-primary" />
-              <span>Completed Models</span>
+              <span>{t('completedModels')}</span>
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -91,7 +94,7 @@ export default async function Overview() {
           <CardHeader className="pb-2">
             <CardTitle className="text-lg flex items-center gap-2">
               <FaCoins className="text-primary" />
-              <span>Available Credits</span>
+              <span>{t('availableCredits')}</span>
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -99,7 +102,7 @@ export default async function Overview() {
           </CardContent>
           <CardFooter className="pt-0">
             <Link href="/get-credits" className="text-sm text-primary hover:underline">
-              Get More Credits
+              {t('getMoreCredits')}
             </Link>
           </CardFooter>
         </Card>
@@ -108,8 +111,8 @@ export default async function Overview() {
       {/* Models Display Area */}
       <Card className="w-full">
         <CardHeader>
-          <CardTitle>Your Models</CardTitle>
-          <CardDescription>Manage and use your trained AI models</CardDescription>
+          <CardTitle>{t('yourModels')}</CardTitle>
+          <CardDescription>{t('manageModels')}</CardDescription>
         </CardHeader>
         <CardContent>
           <ClientSideModelsList serverModels={models ?? []} />

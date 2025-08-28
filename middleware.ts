@@ -1,22 +1,20 @@
-import { createMiddlewareClient } from '@supabase/auth-helpers-nextjs'
-import { NextResponse } from 'next/server'
+import createIntlMiddleware from 'next-intl/middleware';
+import { routing } from './lib/routing';
+import { NextRequest, NextResponse } from 'next/server';
 
-import type { NextRequest } from 'next/server'
-import { Database } from './types/supabase'
+const intlMiddleware = createIntlMiddleware(routing);
 
-export async function middleware(req: NextRequest) {
-  const res = NextResponse.next()
-  // CURSOR: 改动：在本地未配置 Supabase 时跳过中间件初始化；原因：避免启动时报错
-  const canUseSupabase = Boolean(process.env.NEXT_PUBLIC_SUPABASE_URL) && Boolean(process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY)
-  if (!canUseSupabase) {
-    return res
+export default function middleware(request: NextRequest) {
+  // Set pathname header for language detection in root layout
+  const response = intlMiddleware(request);
+  
+  if (response) {
+    response.headers.set('x-pathname', request.nextUrl.pathname);
   }
-  try {
-    const supabase = createMiddlewareClient<Database>({ req, res })
-    await supabase.auth.getSession()
-  } catch (error) {
-    console.error('Middleware error:', error)
-    // 继续处理请求，即使Supabase客户端创建失败
-  }
-  return res
+  
+  return response;
+}
+
+export const config = {
+  matcher: ['/((?!api|_next|_vercel|.*\\..*).*)']
 }
