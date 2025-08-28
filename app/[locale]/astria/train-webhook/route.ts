@@ -18,18 +18,24 @@ if (!resendApiKey) {
 }
 
 if (!supabaseUrl) {
-  throw new Error("MISSING NEXT_PUBLIC_SUPABASE_URL!");
+  console.warn("MISSING NEXT_PUBLIC_SUPABASE_URL! This webhook will not work properly.");
 }
 
 if (!supabaseServiceRoleKey) {
-  throw new Error("MISSING SUPABASE_SERVICE_ROLE_KEY!");
+  console.warn("MISSING SUPABASE_SERVICE_ROLE_KEY! This webhook will not work properly.");
 }
 
 if (!appWebhookSecret) {
-  throw new Error("MISSING APP_WEBHOOK_SECRET!");
+  console.warn("MISSING APP_WEBHOOK_SECRET! This webhook will not work properly.");
 }
 
 export async function POST(request: Request) {
+  if (!supabaseUrl || !supabaseServiceRoleKey || !appWebhookSecret) {
+    return NextResponse.json(
+      { message: "Server configuration error: Missing required environment variables" },
+      { status: 500 }
+    );
+  }
   type TuneData = {
     id: number;
     title: string;

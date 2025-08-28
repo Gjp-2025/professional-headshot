@@ -1,3 +1,5 @@
+"use client";
+
 import { Camera, Clock, Shield, Star, Users, Image } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
 import { useTranslations } from 'next-intl'

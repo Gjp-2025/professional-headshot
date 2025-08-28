@@ -9,8 +9,8 @@ export const routing = defineRouting({
   // Used when no locale matches
   defaultLocale,
 
-  // Use prefix for all locales to avoid routing conflicts
-  localePrefix: 'always'
+  // Only non-default locales get prefixes for better SEO
+  localePrefix: 'as-needed'
 });
 
 // Lightweight wrappers around Next.js' navigation APIs

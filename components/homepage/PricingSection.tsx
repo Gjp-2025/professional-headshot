@@ -1,3 +1,5 @@
+"use client";
+
 import { Badge } from "@/components/ui/badge"
 import ModernPricing from "@/components/homepage/modern-pricing"
 import { useTranslations } from 'next-intl'
